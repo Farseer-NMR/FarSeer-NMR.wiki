@@ -6,4 +6,4 @@
 
 **Inside each *cond\*/* subfolder the generated results are stored.** Those are organized hierarchically equal to the *spectra/* folder according to the defined experimental conditions. **Example:** a titration performed at *298K* for ligand *L1*, will have the following folder tree: *Backbone/Calculations/cond1/298/L1/*.
 
-![](https://lh6.googleusercontent.com/VgpmsBvHjeAsG12HYLvZS5Za5QkrJ7k4aqGcZhpCnI_dQCec1PrEJ-XTKmFCM3BgnIJS-UxaIgvz-ug=w1680-h905)
+![](https://lh6.googleusercontent.com/Jt6MY002hlfvEKaxYW0-YSUB4zD0eHaa-jGKs8QeODy8I847luk-eYhPL1YtS321nRqmduVTxg1amNI=w1680-h905)
