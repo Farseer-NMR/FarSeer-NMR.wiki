@@ -35,7 +35,7 @@ The compacted bar plots are designed to fit half-page width in a scientific revi
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
-<a href="https://lh6.googleusercontent.com/N65OrT7LJNJz6DCeBVueVSdRUWZHTrIFHl6Q61J8QOs3ay4H-JAji97VBD6m7bq3mDiCmZMwIKXQQOU=w1680-h905"> <img src="https://lh6.googleusercontent.com/N65OrT7LJNJz6DCeBVueVSdRUWZHTrIFHl6Q61J8QOs3ay4H-JAji97VBD6m7bq3mDiCmZMwIKXQQOU=w1680-h905" width="350"> </a> | <a href="https://lh5.googleusercontent.com/TB9AH0WtGqA3ZIb6grt-2uS_mapAPZyUqhncU0sUipw29RJBx_im2jt-fWjaIVlUrzGuUez7PYdifJY=w1680-h905"><img src="https://lh5.googleusercontent.com/TB9AH0WtGqA3ZIb6grt-2uS_mapAPZyUqhncU0sUipw29RJBx_im2jt-fWjaIVlUrzGuUez7PYdifJY=w1680-h905" width="350"></a>
+<a href="https://lh6.googleusercontent.com/Ny83dksieqNhhbLprsfjPflI1bxKhMVHRp2HlbmOcUHxo4Dg35a6SO1wnTPX2hmbAAMvUGrxPXSGVpo=w1680-h905"> <img src="https://lh6.googleusercontent.com/Ny83dksieqNhhbLprsfjPflI1bxKhMVHRp2HlbmOcUHxo4Dg35a6SO1wnTPX2hmbAAMvUGrxPXSGVpo=w1680-h905" width="350"> </a> | <a href="https://lh4.googleusercontent.com/58zQYiG0aLL81yK032MHfwL1fx1ppNuOlj47kTF-OmlGsRkkC8vdmEqKQtxdIZLDmuyKAZKDHA_7hjM=w1680-h905"><img src="https://lh4.googleusercontent.com/58zQYiG0aLL81yK032MHfwL1fx1ppNuOlj47kTF-OmlGsRkkC8vdmEqKQtxdIZLDmuyKAZKDHA_7hjM=w1680-h905" width="350"></a>
 
 ### Extended Bar Plot
 The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figure of a single column where plots representing the titration evolution are stacked vertically.
