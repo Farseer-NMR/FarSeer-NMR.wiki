@@ -40,4 +40,9 @@ Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ### Extended Bar Plot
 The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figure of a single column where plots representing the titration evolution are stacked vertically.
 #### Specific features
-* Bars individually identified by residue labels
+* bars individually identified by residue labels up to 100 labels (larger proteins get progressively summarized ticks)
+* customizable x ticks colours
+
+Extended Bar Plot | Full Picture of vertically stacked subplots
+------------ | -------------
+<a href="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905"> <img src="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905" width="350"> </a> | <a href="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905"><img src="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905" width="350"></a>
