@@ -6,5 +6,5 @@ We hope you find here all the necessary information to run, analyse, represent a
 
 * **How to set a calculation...**
 
-* **How to read the data...**
+* **Reading the results...**
   * Where data is stored
