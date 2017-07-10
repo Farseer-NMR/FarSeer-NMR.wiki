@@ -13,15 +13,31 @@ Bellow is represented a dummy example where a randomly generated protein of 100 
 Bar plots represent the evolution of the calculated restraint in configurable and commonly used bar plots. There are three bar plots templates available:  *compacted*, *extended* and *vertical*. 
 
 #### General features
-* a
+* all text is customizable (font type, size and style)
+* X and Y ticks and scales are customizable
+* customizable colours for identification of *lost*, *unassigned* and *measured* bars
+  * *lost* residues can be represented in three different types ('full', 'prev' or 'zero')
+    * 'full', represents full bar
+    * 'prev', represents the value of the previously measured point
+    * 'zero', represents no value
+* customizable bar width
+* identification of Proline residues (boolean flag)
+* user defined labelling of bars
+* user defined colouring of bars
+* grid option
+* significance threshold line
 
 ### Compacted Bar Plot
-The compacted bar plots are designed to fit half-page width in a scientific reviewed publication.
+The compacted bar plots are designed to fit half-page width in a scientific reviewed publication and are generally drawn in an overall figure of cols*rows matrix of subplots.
 #### Specific features
-* resumed x axis ticks.
+* summarized x axis ticks.
 * shadowed regions to represent *unassigned* residues.
-* 
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
 <a href="https://lh6.googleusercontent.com/N65OrT7LJNJz6DCeBVueVSdRUWZHTrIFHl6Q61J8QOs3ay4H-JAji97VBD6m7bq3mDiCmZMwIKXQQOU=w1680-h905"> <img src="https://lh6.googleusercontent.com/N65OrT7LJNJz6DCeBVueVSdRUWZHTrIFHl6Q61J8QOs3ay4H-JAji97VBD6m7bq3mDiCmZMwIKXQQOU=w1680-h905" width="350"> </a> | <a href="https://lh5.googleusercontent.com/TB9AH0WtGqA3ZIb6grt-2uS_mapAPZyUqhncU0sUipw29RJBx_im2jt-fWjaIVlUrzGuUez7PYdifJY=w1680-h905"><img src="https://lh5.googleusercontent.com/TB9AH0WtGqA3ZIb6grt-2uS_mapAPZyUqhncU0sUipw29RJBx_im2jt-fWjaIVlUrzGuUez7PYdifJY=w1680-h905" width="350"></a>
+
+### Extended Bar Plot
+The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figure of a single column where plots representing the titration evolution are stacked vertically.
+#### Specific features
+* Bars individually identified by residue labels
