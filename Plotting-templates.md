@@ -12,10 +12,16 @@ Bellow is represented a dummy example where a randomly generated protein of 100 
 
 Bar plots represent the evolution of the calculated restraint in configurable and commonly used bar plots. There are three bar plots templates available:  *compacted*, *extended* and *vertical*. 
 
-### Compacted Bar Plot
+#### General features
+* a
 
-The compacted bar plots are designed to fit half-page width in a scientific reviewed publication. They have a resumed x axis ticks.
+### Compacted Bar Plot
+The compacted bar plots are designed to fit half-page width in a scientific reviewed publication.
+#### Specific features
+* resumed x axis ticks.
+* shadowed regions to represent *unassigned* residues.
+* 
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
-<a href="https://lh6.googleusercontent.com/Js3jHruw3Bt83HWMjvK_1uDUhLr30rt6CG-ajJ-df4s41jcVCuCFnW3mMQVnkzjnZh2Trw2HG-3TppY=w1680-h905"> <img src="https://lh6.googleusercontent.com/Js3jHruw3Bt83HWMjvK_1uDUhLr30rt6CG-ajJ-df4s41jcVCuCFnW3mMQVnkzjnZh2Trw2HG-3TppY=w1680-h905" width="350"> </a>| <a href="https://lh6.googleusercontent.com/MCxd7hL6pVGBDDSmXEIOoRXkjvRDNX2U0ES_LYZJ0aSFT1U2DULBeABsCz1g8WPvCLcLPepn2JEUi5A=w1680-h905"><img src="https://lh6.googleusercontent.com/MCxd7hL6pVGBDDSmXEIOoRXkjvRDNX2U0ES_LYZJ0aSFT1U2DULBeABsCz1g8WPvCLcLPepn2JEUi5A=w1680-h905" width="350"></a>
+<a href="https://lh6.googleusercontent.com/Js3jHruw3Bt83HWMjvK_1uDUhLr30rt6CG-ajJ-df4s41jcVCuCFnW3mMQVnkzjnZh2Trw2HG-3TppY=w1680-h905"> <img src="https://lh6.googleusercontent.com/Js3jHruw3Bt83HWMjvK_1uDUhLr30rt6CG-ajJ-df4s41jcVCuCFnW3mMQVnkzjnZh2Trw2HG-3TppY=w1680-h905" width="350"> </a>| <a href="https://lh4.googleusercontent.com/TvR6OSLxzdMd0GzYFyPZZrFCg_NB8Yca9m4rcIyynXlJl8QIowdxYiWQhTBvru63xIDkysPEYn9svuA=w1680-h905"><img src="https://lh4.googleusercontent.com/TvR6OSLxzdMd0GzYFyPZZrFCg_NB8Yca9m4rcIyynXlJl8QIowdxYiWQhTBvru63xIDkysPEYn9svuA=w1680-h905" width="350"></a>
