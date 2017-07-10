@@ -5,3 +5,5 @@
 **Conditions subfolders** are numbered accordingly to the analysed conditions (*cond1/*, *cond2/* and *cond3/*). Each of these folders store the **Farseer-NMR generated files** for the respective set of titrations.
 
 **Inside each *cond\*/* subfolder the generated results are stored.** Those are organized hierarchically equal to the *spectra/* folder according to the defined experimental conditions. **Example:** a titration performed at *298K* for ligand *L1*, will have the following folder tree: *Backbone/Calculations/cond1/298/L1/*.
+
+![]( https://www.dropbox.com/s/xzdv2r0zekv8ulg/results_hierarchy.png)
