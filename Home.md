@@ -10,3 +10,4 @@ We hope you find here all the necessary information to run, analyse, represent a
   * The *.log* file
   * [The results' folder hierarchy](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy)
   * [Reading the results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)
+  * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
