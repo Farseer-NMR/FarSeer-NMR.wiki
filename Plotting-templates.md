@@ -89,3 +89,8 @@ One of the most innovative plots of Farseer-NMR is the Chemical Shift Scatter pl
 CSPs Scatter Plot | Full Picture representing the whole protein
 ------------ | -------------
 <a href="https://lh6.googleusercontent.com/bsDtvBh5TbwN6Q3NHGQtuLMZOXWBIXhlY7zzoLCMD8x4avrIFPGoEflQSxYmvrmvgqfLiius5II17f4=w1680-h905"> <img src="https://lh6.googleusercontent.com/bsDtvBh5TbwN6Q3NHGQtuLMZOXWBIXhlY7zzoLCMD8x4avrIFPGoEflQSxYmvrmvgqfLiius5II17f4=w1680-h905" width="350"> </a> | <a href="https://lh6.googleusercontent.com/RSfRsGRnxoq3nc1Xf-9VwntyGJD15GAiEmaBNmdPMgLr0_z1I6QL_wSakQLu6GRvShVvKwwuPHKSNBo=w1680-h905"><img src="https://lh6.googleusercontent.com/RSfRsGRnxoq3nc1Xf-9VwntyGJD15GAiEmaBNmdPMgLr0_z1I6QL_wSakQLu6GRvShVvKwwuPHKSNBo=w1680-h905" height="500"></a>
+
+## Chemical Shift Scatter Flower Plot
+Following the idea of the Chemical Shift Scatter Plot, the *Flower* plot amasses all that information on a single plot. The spreading of the chemical shifts away from the centre resemble a flower petals, allowing to easily discriminate those affected residues and to group them according to their changing nature.
+
+<a href="https://lh3.googleusercontent.com/SJR2ghYO2KgGAU-2pTqMx6Pr79BpF67YimQbQpWpJbUQW7psLtcWxQ4mU4KvyUdT2NJsvwNftbEO5Ps=w1680-h905"><img src="https://lh3.googleusercontent.com/SJR2ghYO2KgGAU-2pTqMx6Pr79BpF67YimQbQpWpJbUQW7psLtcWxQ4mU4KvyUdT2NJsvwNftbEO5Ps=w1680-h905" height="500"></a>
