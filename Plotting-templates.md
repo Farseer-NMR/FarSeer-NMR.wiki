@@ -59,15 +59,16 @@ Residue evolution plots represent the evolution of a given restraint over the wh
 
 #### General features
 * Allows data fitting!
-* all text is customizable (font type, size and style)
+* all text and labels are customizable (font type, size and style)
 * X and Y ticks and scales are customizable
 * customizable colours:
   * shades
   * plot colour
   * fit colour
 * customizable lines width
-* identification of unassigned and lost residues
+* identification of unassigned and 'lost' residues
+  * 'lost' residues have no data point in plots
 
 Residue Evolution Plot | Full Picture representing the whole protein
 ------------ | -------------
-<a href="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905"> <img src="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905" height="500"> </a> | <a href="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905"><img src="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905" width="350"></a>
+<a href="https://lh4.googleusercontent.com/YCD6ELbaHAB-B8NH4GOZ90MMmnBriStYqC9E82BT6W1LVfXfqSBfFMjIPmJceeXlqG6Magr2S72E5No=w1680-h905"> <img src="https://lh4.googleusercontent.com/YCD6ELbaHAB-B8NH4GOZ90MMmnBriStYqC9E82BT6W1LVfXfqSBfFMjIPmJceeXlqG6Magr2S72E5No=w1680-h905" width="350"> </a> | <a href="https://lh3.googleusercontent.com/dGpn6hAgccx7UCFOg3uSw3pisuWcsa--C3B4Npkkjjn5eE9U29rUaO0CtrtCQ4dA9rDsYL0FMB5xpaY=w1680-h905"><img src="https://lh3.googleusercontent.com/dGpn6hAgccx7UCFOg3uSw3pisuWcsa--C3B4Npkkjjn5eE9U29rUaO0CtrtCQ4dA9rDsYL0FMB5xpaY=w1680-h905" height="500"></a>
