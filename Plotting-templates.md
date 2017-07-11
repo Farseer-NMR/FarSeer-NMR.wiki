@@ -38,11 +38,19 @@ Compacted Bar Plot | Full Picture in a 3x3 subplot table
 <a href="https://lh6.googleusercontent.com/yxlaPoMPETkZHmPZ9AKeIY0d22JZSd2zgfw-1pHvPaYTGhRV0Zdls5BcPQ_nU4hY-iQV8-u0Rs9Catw=w1680-h905"> <img src="https://lh6.googleusercontent.com/yxlaPoMPETkZHmPZ9AKeIY0d22JZSd2zgfw-1pHvPaYTGhRV0Zdls5BcPQ_nU4hY-iQV8-u0Rs9Catw=w1680-h905" width="350"> </a> | <a href="https://lh3.googleusercontent.com/dYPKJRoTZbxor2CVLSmw8UkzOGe8ygtMvyy1Yq97DEBRqlowpIGmceJiG3dY8WIByzc-QKtNI7mt9po=w1680-h905"><img src="https://lh3.googleusercontent.com/dYPKJRoTZbxor2CVLSmw8UkzOGe8ygtMvyy1Yq97DEBRqlowpIGmceJiG3dY8WIByzc-QKtNI7mt9po=w1680-h905" width="350"></a>
 
 ### Extended Bar Plot
-The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figure of a single column where plots representing the titration evolution are stacked vertically.
+The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figures vertically stacked subplots representing the titration evolution.
 #### Specific features
 * bars individually identified by residue labels up to 100 labels (larger proteins get progressively summarized ticks)
 * customizable x ticks colours
 
 Extended Bar Plot | Full Picture of vertically stacked subplots
+------------ | -------------
+<a href="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905"> <img src="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905" width="350"> </a> | <a href="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905"><img src="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905" width="350"></a>
+
+### Vertical Bar Plots
+The vertical bar plot is designed to fit narrow spaces and column organization styles in a scientific reviewed publication and are generally drawn in an overall figures of horizontally stacked subplots representing the titration evolution.
+
+
+Vertical Bar Plot | Full Picture of horizontally stacked subplots
 ------------ | -------------
 <a href="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905"> <img src="https://lh5.googleusercontent.com/jYou7yvYhWCVkYETqnJE3znlqZrQhL0mvreZFlnAhmt8mk6K1RsgYEZahj_8dBqk-geJYSbljgd2scU=w1680-h905" width="350"> </a> | <a href="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905"><img src="https://lh6.googleusercontent.com/VPV1L_YeVho8ajtl09hI5U-3QVdWAwA2K8MDhL6pP9DHqdk8PQ5GrpUHPFwZXpWi8AUxHb0JCT2J248=w1680-h905" width="350"></a>
