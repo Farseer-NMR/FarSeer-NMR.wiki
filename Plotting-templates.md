@@ -50,7 +50,24 @@ Extended Bar Plot | Full Picture of vertically stacked subplots
 ### Vertical Bar Plots
 The vertical bar plot is designed to fit narrow spaces and column organization styles in a scientific reviewed publication and are generally drawn in an overall figures of horizontally stacked subplots representing the titration evolution.
 
-
 Vertical Bar Plot | Full Picture of horizontally stacked subplots
+------------ | -------------
+<a href="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905"> <img src="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905" height="500"> </a> | <a href="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905"><img src="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905" width="350"></a>
+
+## Residue Evolution Plots
+Residue evolution plots represent the evolution of a given restraint over the whole titration for each individual residue. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body. The data represented this manner can be fit to a given equation.
+
+#### General features
+* Allows data fitting!
+* all text is customizable (font type, size and style)
+* X and Y ticks and scales are customizable
+* customizable colours:
+  * shades
+  * plot colour
+  * fit colour
+* customizable lines width
+* identification of unassigned and lost residues
+
+Residue Evolution Plot | Full Picture representing the whole protein
 ------------ | -------------
 <a href="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905"> <img src="https://lh6.googleusercontent.com/cXY3umuJcG7LdLIAK4ZLIq_okeh2zQZcEBt5etD2-EIl4NFJ_cXZcnnhB8Co5AwUKL6Y2CZR6Nd2ujE=w1680-h905" height="500"> </a> | <a href="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905"><img src="https://lh3.googleusercontent.com/LbLmclWr3UAHBaWVEGn7CYvR3jNPY7CizDdI05Bm1hYbUaCff1b2Z0BiOoI6v9kEKvfjINgyN0HLzg0=w1680-h905" width="350"></a>
