@@ -72,3 +72,20 @@ Residue evolution plots represent the evolution of a given restraint over the wh
 Residue Evolution Plot | Full Picture representing the whole protein
 ------------ | -------------
 <a href="https://lh4.googleusercontent.com/YCD6ELbaHAB-B8NH4GOZ90MMmnBriStYqC9E82BT6W1LVfXfqSBfFMjIPmJceeXlqG6Magr2S72E5No=w1680-h905"> <img src="https://lh4.googleusercontent.com/YCD6ELbaHAB-B8NH4GOZ90MMmnBriStYqC9E82BT6W1LVfXfqSBfFMjIPmJceeXlqG6Magr2S72E5No=w1680-h905" width="350"> </a> | <a href="https://lh3.googleusercontent.com/dGpn6hAgccx7UCFOg3uSw3pisuWcsa--C3B4Npkkjjn5eE9U29rUaO0CtrtCQ4dA9rDsYL0FMB5xpaY=w1680-h905"><img src="https://lh3.googleusercontent.com/dGpn6hAgccx7UCFOg3uSw3pisuWcsa--C3B4Npkkjjn5eE9U29rUaO0CtrtCQ4dA9rDsYL0FMB5xpaY=w1680-h905" height="500"></a>
+
+## Chemical Shift Scatter Plot
+One of the most innovative plots of Farseer-NMR is the Chemical Shift Scatter plot: it translates to a plot the chemical shift evolution in the two observed dimensions (general 1H and 15N) for every residue separately. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body.
+
+### General features
+* all text and labels are customizable (font type, size and style)
+* customizable colours:
+  * colour of gradients
+  * colour of shapes
+  * colour of missing data points ('lost' residues')
+* customizable points styles: list of ordered shapes or colour gradient circle.
+* identification of unassigned and 'lost' residues
+* external configurable rule (default to 0.01 ppm) that is centred at the origin
+
+CSPs Scatter Plot | Full Picture representing the whole protein
+------------ | -------------
+<a href="https://lh6.googleusercontent.com/bsDtvBh5TbwN6Q3NHGQtuLMZOXWBIXhlY7zzoLCMD8x4avrIFPGoEflQSxYmvrmvgqfLiius5II17f4=w1680-h905"> <img src="https://lh6.googleusercontent.com/bsDtvBh5TbwN6Q3NHGQtuLMZOXWBIXhlY7zzoLCMD8x4avrIFPGoEflQSxYmvrmvgqfLiius5II17f4=w1680-h905" width="350"> </a> | <a href="https://lh6.googleusercontent.com/RSfRsGRnxoq3nc1Xf-9VwntyGJD15GAiEmaBNmdPMgLr0_z1I6QL_wSakQLu6GRvShVvKwwuPHKSNBo=w1680-h905"><img src="https://lh6.googleusercontent.com/RSfRsGRnxoq3nc1Xf-9VwntyGJD15GAiEmaBNmdPMgLr0_z1I6QL_wSakQLu6GRvShVvKwwuPHKSNBo=w1680-h905" height="500"></a>
