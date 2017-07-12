@@ -35,7 +35,7 @@ The compacted bar plots are designed to fit half-page width in a scientific revi
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png?raw=true" alt="My picture" width="250"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png?raw=true" alt="My picture" height="500"></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png?raw=true" alt="My picture" width="250"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png?raw=true" alt="My picture" width="500"></a>
 
 ### Extended Bar Plot
 The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figures vertically stacked subplots representing the titration evolution.
