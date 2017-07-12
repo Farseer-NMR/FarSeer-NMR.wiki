@@ -35,7 +35,7 @@ The compacted bar plots are designed to fit half-page width in a scientific revi
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
-![Compacted Bar subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png?raw=true) | ![compacted bar full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png?raw=true)
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted_1.png?raw=true" alt="My picture" width="250"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_compacted.png?raw=true" alt="My picture" height="500"></a>
 
 ### Extended Bar Plot
 The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figures vertically stacked subplots representing the titration evolution.
@@ -45,14 +45,14 @@ The extended bay plot is designed to fit whole page width in a scientific review
 
 Extended Bar Plot | Full Picture of vertically stacked subplots
 ------------ | -------------
-![Extended Bar subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended_1.png?raw=true) | ![Extended bar full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended.png?raw=true)
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended_1.png?raw=true" alt="My picture" width="250"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended.png?raw=true" alt="My picture" height="500"></a>
 
 ### Vertical Bar Plots
 The vertical bar plot is designed to fit narrow spaces and column organization styles in a scientific reviewed publication and are generally drawn in an overall figures of horizontally stacked subplots representing the titration evolution.
 
 Vertical Bar Plot | Full Picture of horizontally stacked subplots
 ------------ | -------------
-![Vertical Bar subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical_1.png?raw=true) | ![Vertical bar full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical.png?raw=true)
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical_1.png?raw=true" alt="My picture" height="500"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical.png?raw=true" alt="My picture" height="500"></a>
 
 ## Residue Evolution Plots
 Residue evolution plots represent the evolution of a given restraint over the whole titration for each individual residue. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body. The data represented this manner can be fit to a given equation.
@@ -71,7 +71,7 @@ Residue evolution plots represent the evolution of a given restraint over the wh
 
 Residue Evolution Plot | Full Picture representing the whole protein
 ------------ | -------------
-![Residue Evolution Subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo_1.png?raw=true) | ![Residue Evolution full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo.png?raw=true)
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo_1.png?raw=true" alt="My picture" height="250"></a> | <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo.png?raw=true" alt="My picture" height="500"></a>
 
 ## Chemical Shift Scatter Plot
 One of the most innovative plots of Farseer-NMR is the Chemical Shift Scatter plot: it translates to a plot the chemical shift evolution in the two observed dimensions (general 1H and 15N) for every residue separately. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body.
