@@ -45,14 +45,14 @@ The extended bay plot is designed to fit whole page width in a scientific review
 
 Extended Bar Plot | Full Picture of vertically stacked subplots
 ------------ | -------------
-<a href="https://3.bp.blogspot.com/-XhlY6w39X0M/WWX-2qhdhqI/AAAAAAAACyM/nSbskeUJpOYnJm34P1VsCgUkOZaUETE5gCPcBGAYYCw/s1600/CSP_bar_extended_1.png"> <img src="https://3.bp.blogspot.com/-XhlY6w39X0M/WWX-2qhdhqI/AAAAAAAACyM/nSbskeUJpOYnJm34P1VsCgUkOZaUETE5gCPcBGAYYCw/s1600/CSP_bar_extended_1.png" width="350"> </a> | <a href="https://2.bp.blogspot.com/-tzFFZYsHyBc/WWX-2v57IcI/AAAAAAAACyQ/GLu2lOcDL5IFXHysW4sU6A60zeN0cnreQCPcBGAYYCw/s1600/CSP_bar_extended.png"><img src="https://2.bp.blogspot.com/-tzFFZYsHyBc/WWX-2v57IcI/AAAAAAAACyQ/GLu2lOcDL5IFXHysW4sU6A60zeN0cnreQCPcBGAYYCw/s1600/CSP_bar_extended.png" width="350"></a>
+![Extended Bar subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended_1.png?raw=true) | ![Extended bar full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_extended.png?raw=true)
 
 ### Vertical Bar Plots
 The vertical bar plot is designed to fit narrow spaces and column organization styles in a scientific reviewed publication and are generally drawn in an overall figures of horizontally stacked subplots representing the titration evolution.
 
 Vertical Bar Plot | Full Picture of horizontally stacked subplots
 ------------ | -------------
-<a href="https://2.bp.blogspot.com/-TwsUMl0Rq2w/WWX-3Pd8vNI/AAAAAAAACys/05XSCeXdW1k4I_iIsx7IxpEuTTU3AH5wgCPcBGAYYCw/s1600/CSP_bar_vertical_1.png"> <img src="https://2.bp.blogspot.com/-TwsUMl0Rq2w/WWX-3Pd8vNI/AAAAAAAACys/05XSCeXdW1k4I_iIsx7IxpEuTTU3AH5wgCPcBGAYYCw/s1600/CSP_bar_vertical_1.png" height="500"> </a> | <a href="https://1.bp.blogspot.com/-F9Yb1_0nFOI/WWX-2xtz1DI/AAAAAAAACys/eKvLyBSm64EIM3RerLGuKGZOyd_KfPaEgCPcBGAYYCw/s1600/CSP_bar_vertical.png"><img src="https://1.bp.blogspot.com/-F9Yb1_0nFOI/WWX-2xtz1DI/AAAAAAAACys/eKvLyBSm64EIM3RerLGuKGZOyd_KfPaEgCPcBGAYYCw/s1600/CSP_bar_vertical.png" width="350"></a>
+![Vertical Bar subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical_1.png?raw=true) | ![Vertical bar full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_bar_vertical.png?raw=true)
 
 ## Residue Evolution Plots
 Residue evolution plots represent the evolution of a given restraint over the whole titration for each individual residue. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body. The data represented this manner can be fit to a given equation.
@@ -71,7 +71,7 @@ Residue evolution plots represent the evolution of a given restraint over the wh
 
 Residue Evolution Plot | Full Picture representing the whole protein
 ------------ | -------------
-<a href="https://4.bp.blogspot.com/-rZ4h7FHGHzU/WWX-3QT8PDI/AAAAAAAACys/wNHvXZYFivMEn8zijp0DTclTgM6Q4jU5ACPcBGAYYCw/s1600/CSP_res_evo_1.png"> <img src="https://4.bp.blogspot.com/-rZ4h7FHGHzU/WWX-3QT8PDI/AAAAAAAACys/wNHvXZYFivMEn8zijp0DTclTgM6Q4jU5ACPcBGAYYCw/s1600/CSP_res_evo_1.png" width="350"> </a> | <a href="https://3.bp.blogspot.com/-UgxcpJuN7Jw/WWX-3b6eywI/AAAAAAAACys/M23p4faEm7UjXHrKUQTy3QnSJZihwyFygCPcBGAYYCw/s1600/CSP_res_evo.png"><img src="https://3.bp.blogspot.com/-UgxcpJuN7Jw/WWX-3b6eywI/AAAAAAAACys/M23p4faEm7UjXHrKUQTy3QnSJZihwyFygCPcBGAYYCw/s1600/CSP_res_evo.png" height="500"></a>
+![Residue Evolution Subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo_1.png?raw=true) | ![Residue Evolution full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CSP_res_evo.png?raw=true)
 
 ## Chemical Shift Scatter Plot
 One of the most innovative plots of Farseer-NMR is the Chemical Shift Scatter plot: it translates to a plot the chemical shift evolution in the two observed dimensions (general 1H and 15N) for every residue separately. The generated figure is amasses one subplot for each residue in a *mxn* matrix. It is designed to fit a page width under the *Supporting Information* of a scientific manuscript. Individual plots can be cropped externally and used in specific figures of the main article body.
@@ -88,9 +88,9 @@ One of the most innovative plots of Farseer-NMR is the Chemical Shift Scatter pl
 
 CSPs Scatter Plot | Full Picture representing the whole protein
 ------------ | -------------
-<a href="https://2.bp.blogspot.com/-aKS25PZMcNA/WWX-19Ji6fI/AAAAAAAACys/PFtgZgeNUFwCBWy367x2hGnsnhdzLSc9ACPcBGAYYCw/s1600/15N_vs_1H_cs_scatter_1.png"> <img src="https://2.bp.blogspot.com/-aKS25PZMcNA/WWX-19Ji6fI/AAAAAAAACys/PFtgZgeNUFwCBWy367x2hGnsnhdzLSc9ACPcBGAYYCw/s1600/15N_vs_1H_cs_scatter_1.png" width="350"> </a> | <a href="https://1.bp.blogspot.com/-gfKS1ejk2cA/WWX-115uryI/AAAAAAAACys/i5465K8E_vcZkSPv3C2HEDOgKpjKPyzzACPcBGAYYCw/s1600/15N_vs_1H_cs_scatter.png"><img src="https://1.bp.blogspot.com/-gfKS1ejk2cA/WWX-115uryI/AAAAAAAACys/i5465K8E_vcZkSPv3C2HEDOgKpjKPyzzACPcBGAYYCw/s1600/15N_vs_1H_cs_scatter.png" height="500"></a>
+![CSP Scatter Subplot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/15N_vs_1H_cs_scatter_1.png?raw=true) | ![CSP Scatter full plot](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/15N_vs_1H_cs_scatter.png?raw=true)
 
 ## Chemical Shift Scatter Flower Plot
 Following the idea of the Chemical Shift Scatter Plot, the *Flower* plot amasses all that information on a single plot. The spreading of the chemical shifts away from the centre resemble a flower petals, allowing to easily discriminate those affected residues and to group them according to their changing nature.
 
-<a href="https://2.bp.blogspot.com/-6zmK0sHET_U/WWX-1w9bJwI/AAAAAAAACys/iYGTW1OJg0oLXhPKSvN9nrjDYeEVDzv7QCPcBGAYYCw/s1600/15N_vs_1H_cs_scatter_flower.png"><img src="https://2.bp.blogspot.com/-6zmK0sHET_U/WWX-1w9bJwI/AAAAAAAACys/iYGTW1OJg0oLXhPKSvN9nrjDYeEVDzv7QCPcBGAYYCw/s1600/15N_vs_1H_cs_scatter_flower.png" height="500"></a>
+![CSP Scatter Flower](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/15N_vs_1H_cs_scatter_flower.png?raw=true)
