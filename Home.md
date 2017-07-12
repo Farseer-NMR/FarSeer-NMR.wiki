@@ -14,6 +14,6 @@ We hope you find here all the necessary information to run, analyse, represent a
   * [Reading the results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)
   * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
 
-* FAQ
+* **FAQ**
 
-* The team / How to cite
+* **The Team / How to cite**
