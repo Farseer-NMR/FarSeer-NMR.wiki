@@ -7,7 +7,7 @@ We hope you find here all the necessary information to run, analyse, represent a
 * **How to set a calculation...**
 
 * **Reading the results...**
-  * The *.log* file
+  * [The *log* file](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file)
   * [The results' folder hierarchy](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy)
   * [Reading the results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)
   * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
