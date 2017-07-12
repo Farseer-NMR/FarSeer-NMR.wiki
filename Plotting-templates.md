@@ -35,7 +35,7 @@ The compacted bar plots are designed to fit half-page width in a scientific revi
 
 Compacted Bar Plot | Full Picture in a 3x3 subplot table
 ------------ | -------------
-[[Documentation/images/CSP_bar_compacted_1.png]] | [[Documentation/images/CSP_bar_compacted.png]]
+[[/Documentation/images/CSP_bar_compacted_1.png]] | [[/Documentation/images/CSP_bar_compacted.png]]
 
 ### Extended Bar Plot
 The extended bay plot is designed to fit whole page width in a scientific reviewed publication and are generally drawn in an overall figures vertically stacked subplots representing the titration evolution.
