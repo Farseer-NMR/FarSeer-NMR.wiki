@@ -13,5 +13,26 @@ Farseer-NMR was thought and is designed to analyse titration NMR experiments. Un
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png?raw=true" width=700></a>
 
-# Formatting Peaklists tables
+# Formatting Peaklits
+
+Experimental NMR peaklists derived from titration experiments greatly deviate from idiality: 1) not every residue in the protein has a peak entry in the peaklists (e.i. unassigned residues) and 2) peaks are lost along the titration which results in peaklists with different sizes/entries/rows, that is peaks identified. This difference in size hinders the possibility to directly compare the two peaklists files, comparing row by row, because rows identify won't match.
+
+<img>
+
+## Identifying the *unassigned* and *lost* residues
+
+The first task Farseer-NMR performs is to expand all the peaklists to the same size by adding *dummy* rows conrresponding to the *lost* and *unassigned* residues. Moreover, 4 additional columns are added with the information corresponding to the *residue number*, *1-letter* aminoacid code, *3-letter* aminoacid code and a *Peak Status* information column which states if the peak was *measured*, *lost* or *unassigned*.
+
+<img>
+
+# Performing the Calculations
+
+As described in [analysing a titration experiment](), Farseer-NMR compares each data point (peaklists) to the reference experiment and calcualtes the user-required restraints. The results are added as columns in the parsed peaklists, which are exported at the end of the calculation.
+
+<img>
+
+# Plotting the results
+
+Farseer-NMR contains a set of publication-quality plotting templates to represent the calculated data. For each titration analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements. Read further on [how are Farseer-NMR results organized](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results) and about the [plotting templates available](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates).
+
 
