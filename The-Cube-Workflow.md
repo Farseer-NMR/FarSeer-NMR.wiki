@@ -1,3 +1,6 @@
+# The Cube Workflow
+
+
 # A practical example
 ### Experimentally...
 A protein receptor was screened against 4 different ligands over a concentration range of 5 crescent ratios and at three different temperatures. Experimentally, this example translates to a **set** of 4*3=12 independent titration experiments, corresponding to the different temperature/ligand combinations:
