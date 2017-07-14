@@ -15,6 +15,8 @@ We hope you find here all the necessary information to run, analyse, represent a
   * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
   * [The &#916;PRE case](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
 
+* **A list of deeper technical explanations**
+
 * **FAQ**
 
 * **The Team / How to cite**
