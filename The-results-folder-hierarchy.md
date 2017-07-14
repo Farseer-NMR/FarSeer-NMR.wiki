@@ -4,6 +4,6 @@
 
 **The conditions subfolders** store the results of the different sets of the analysed titrations and are numbered accordingly to the condition variable that defines the set (*cond1/*, *cond2/* and *cond3/*) - see also [Farseer Cube](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube). The *cond\**/ folder tree respects the hierarchy of the *spectra/* folder where each subfolder is a titration of the *cond\**/ set. **Example:** the results generated for a titration performed at *298K* for ligand *L1*, will be stored under the following folder tree: *Backbone/Calculations/cond1/298/L1/*. Each of these titration subfolders store the corresponding **Farseer-NMR generated files**.
 
-![Example of a Farseer-NMR calculation folder](https://lh6.googleusercontent.com/Jt6MY002hlfvEKaxYW0-YSUB4zD0eHaa-jGKs8QeODy8I847luk-eYhPL1YtS321nRqmduVTxg1amNI=w1680-h905)
+![Example of a Farseer-NMR calculation folder](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/results_hierarchy.png?raw=true)
 
-Continue with ...[reading the titration results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)...
+Continue [reading the titration results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)...
