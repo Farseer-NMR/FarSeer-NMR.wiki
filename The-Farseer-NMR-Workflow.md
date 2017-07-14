@@ -33,9 +33,14 @@ Afterwards, *lost* residues are identified by comparing a peaklist with the refe
 
 # Performing the Calculations
 
-As described in [analysing a titration experiment](), Farseer-NMR compares each data point (peaklists) to the reference experiment and calculates the user-required restraints. The results are added as columns in the parsed peaklists, which are exported at the end of the calculation.
+As described in [analysing a titration experiment](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow#the-concept-of-analysing-a-titration-experiment), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-required restraints. The results are added as columns in the parsed peaklists, which are exported at the end of the calculation altogether. Farseer-NMR can calculate:
 
-<img>
+*follow the links for further explanation*
+1. Chemical shift perturbations (CSP) for each nuclei
+2. Combined Chemical shift perturbations.
+3. [Data Fitting]()
+3. Intensity rations
+4. [&#916;PRE](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
 
 # Plotting the results
 
