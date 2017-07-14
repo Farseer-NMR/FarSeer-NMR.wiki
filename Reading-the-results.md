@@ -2,7 +2,7 @@
 
 Inside each titration result folder you will find different subfolders that organize the output results data: tables, parsed files and plots.
 
-![Titration folder representation](https://lh4.googleusercontent.com/-FVE4okh0pHZYGb0PHycMpB5Y52OETyrQ_q-iEZPm5X0Pk1M020DtJusM5NOH17MAYqmj5oftrH2VOY=w1680-h905)
+![Titration folder representation](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration_folder.png?raw=true)
 
 The **FullPeaklists/** folder store the parsed peaklist that constitute the titration analysed in *tab separated* files. These peaklists have the same information originally input for the calculation plus additional features:
 1. All peaklists are parsed to the same length (number of rows/residues) so that they can be easily compared externally,
