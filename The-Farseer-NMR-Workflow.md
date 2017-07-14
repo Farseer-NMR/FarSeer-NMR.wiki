@@ -15,13 +15,13 @@ Farseer-NMR was thought and is designed to analyse titration NMR experiments. Un
 
 # Formatting Peaklits
 
-Experimental NMR peaklists derived from titration experiments greatly deviate from idiality: 1) not every residue in the protein has a peak entry in the peaklists (e.i. unassigned residues) and 2) peaks are lost along the titration which results in peaklists with different sizes/entries/rows, that is peaks identified. This difference in size hinders the possibility to directly compare the two peaklists files, comparing row by row, because rows identify won't match.
+Experimental NMR peaklists derived from titration experiments greatly deviate from ideality: **1)** not every residue in the protein has a peak entry in the peaklists (*unassigned residues*) and **2)** peaks are lost along the titration experiment which results in peaklists files with different sizes/entries/rows. This difference in size greatly difficult the possibility to directly compare the peaklists files, because rows won't match when comparing row by row. The first task of Farseer-NMR is to arrange all the input peaklists to the same size by adding *dummy* rows to represent the *unassigned* and *lost* peaks.
 
 <img>
 
 ## Identifying the *unassigned* and *lost* residues
 
-The first task Farseer-NMR performs is to expand all the peaklists to the same size by adding *dummy* rows conrresponding to the *lost* and *unassigned* residues. Moreover, 4 additional columns are added with the information corresponding to the *residue number*, *1-letter* aminoacid code, *3-letter* aminoacid code and a *Peak Status* information column which states if the peak was *measured*, *lost* or *unassigned*.
+The first task Farseer-NMR performs is to expand all the peaklists to the same size by adding *dummy* rows corresponding to the *lost* and *unassigned* residues. Additionally, 4 new columns are added with the information corresponding to the *residue number*, *1-letter* aminoacid code, *3-letter* aminoacid code and a *Peak Status* column which states whether the peak was *measured*, *lost* or *unassigned*.
 
 <img>
 
