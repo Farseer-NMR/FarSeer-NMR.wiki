@@ -37,7 +37,7 @@ As described in [analysing a titration experiment](https://github.com/joaomcteix
 
 *follow the links for further explanation*
 1. Chemical shift perturbations (CSP) for each nuclei
-2. Combined Chemical shift perturbations.
+2. [Combined Chemical shift perturbations]()
 3. [Data Fitting]()
 3. Intensity rations
 4. [&#916;PRE](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
