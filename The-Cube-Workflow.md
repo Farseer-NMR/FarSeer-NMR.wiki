@@ -1,5 +1,4 @@
-# The Cube Workflow
-
+![](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube.gif?raw=true)
 
 # A practical example
 ### Experimentally...
