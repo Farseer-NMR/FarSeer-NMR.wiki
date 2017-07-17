@@ -15,6 +15,8 @@ The cube of data can then be sliced along any axis at fixed positions for the ot
 
 To each titration extracted, Farseer-NMR executes the [whole analysis workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow), where restraints are calculated and data are plotted.
 
+<img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_workflow.gif?raw=true" width=400>
+
 In this way, the answer to three scientific questions can be easily extracted:  
 1. How does the system evolves with the increase in *ligand concentration*?  
 2. How does the system evolves with the *ligand nature*?  
