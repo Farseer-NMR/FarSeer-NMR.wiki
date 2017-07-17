@@ -11,6 +11,8 @@ Farseer-NMR loads the whole input data to a [numpy](http://www.numpy.org/)/[pand
 
 ![preparation of the farseer-NMR cube](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/preparation_of_cube.jpg?raw=true)
 
+## Reading the data
+
 The cube of data can then be sliced along any axis at fixed positions for the other two axes to generate single 1D-vectors which are, in fact, independent titrations. In this way, out of 12 experimentally acquired titrations, *Farseer-NMR can extract up to 47 *in silico* titrations* by combining the different experimental variables. 
 
 To each titration extracted, Farseer-NMR executes the [whole analysis workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow), where restraints are calculated and data are plotted.
