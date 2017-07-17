@@ -6,9 +6,9 @@ We hope you find here all the necessary information to run, analyse, represent a
 
 * [What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR%3F)
 
-* [The basic Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
+* [The basic titration Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
 
-* [The Multi-condition Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube)
+* [The Multi-condition titration](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube)
 
 * [Comparative Analysis]()
 
