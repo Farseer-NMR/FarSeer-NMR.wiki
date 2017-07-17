@@ -2,23 +2,33 @@ Welcome to the FarSeer-NMR wiki!
 
 We hope you find here all the necessary information to run, analyse, represent and publish your data with **Farseer-NMR**, saving several days of hard work and performing complex analysis with simple experimental sets.
 
-* **[What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR%3F)**
+## Understanding Farseer-NMR
 
-* **[The basic Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)**
+* [What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR%3F)
 
-* **[The Cube workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube)**
+* [The basic Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
 
-* **How to set a calculation...**
+* [The Multi-condition Farseer-NMR Workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube)
 
-* **Reading the results...**
+* [Comparative Analysis]()
+
+* [Axes Restrictions]()
+
+## Technical Documentation
+
+* How to set a calculation
+
+* Reading the results:
   * [The *log* file](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file)
   * [The results' folder hierarchy](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy)
   * [Reading the results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)
   * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
   * [The &#916;PRE case](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
 
-* **A list of deeper technical explanations**
+* A list of deeper technical explanations
 
-* **FAQ**
+## Miscellaneous
 
-* **The Team / How to cite**
+* FAQ
+* The Team
+* How to cite
