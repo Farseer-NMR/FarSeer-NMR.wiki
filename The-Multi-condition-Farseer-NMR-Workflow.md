@@ -2,19 +2,16 @@ Farseer-NMR is more than a simplistic tool to automate the analysis of titration
 
 **Consider the following example:**
 
-Given a protein system **P**, what is the binding profile of the ligand **L1** along a concentration range **R1** of five points and at temperature **T**? This experimental setup corresponds to a titration experiment. Imagine protein **P** is screened against four different ligands (**L2**, **L3**, **L4**) and at three different temperatures (**T1**, **T2**, **T3**); this setup corresponds to a total of 12 experimentally performed titrations.
+> Given a protein system **P**, what is the binding profile of the ligand **L1** along a concentration range **R** of five points and at temperature **T1**? This experimental setup corresponds to a titration experiment. Imagine that protein **P** is screened against four different ligands (**L1**, **L2**, **L3**, **L4**) and at three different temperatures (**T1**, **T2**, **T3**); this setup corresponds to a total of 12 experimentally performed titrations containing 60 total 2D-NMR experiments.
+
+### How is a multicondition set of titrations analysed by Farseer-NMR?
+Farseer-NMR loads the whole input data to a three-dimensional cubic matrix, where the cube axes are the experimental variables data points (temperature range, ligand nature and ligand concentration). In fact, each point in the cube coordinate space is a 2D-NMR peaklist (with rows and columns) which render our three-dimensional cubic matrix a five-dimensional matrix instead. But, for the sake of simplicity, lets consider each peaklist a single point and reduce the whole matrix to a 3D-cube. The cube can be sliced in any direction to generate single 1D-vectors which have, in fact, the profile of a titration. Therefore, even though experimentally only 12 titrations where acquired, we can extract up to 47 *in silico* titrations by alternating the combination of data points (peaklists). For example, from the data matrix we can extract an artificial titration corresponding to evolution of the system **L1**/**R1** along a temperature range, or, the system **T2**/**R1** along the ligand nature.
 
 
-Farseer-NMR loads the input data to a three-dimensional cubic matrix, where the cube axes are the experimental variables data points, say temperature range, ligand nature and ligand concentration. In fact, each point in the cube coordinates is a 2D-NMR peaklist which render our three-dimensional cubic matrix a five-dimensional matrix instead. Once part of a 5D-matrix, NMR-peaklists titration data can be sliced and queried without restrictions and a multitude of *in silico* generated titrations can be analysed.
 
 
 
-Each vector inside the cube can be viewed as a tritration where the first point is the reference experiment. 
 
-
-Queries along the different axes represent different and specific scientific questions that are encrypted in the data and can be *in silico* investigated by Farseer-NMR.
-
-In an example, given 12 titrations spanning three different conditions (say, temperature, ligand nature and ligand concentration), Farseer-NMR can analyse all the possible combinations of data which results in 47 different titrations analysed as described in the [Farseer-NMR Workflow](). *Bellow, a graphical representation of the  prior to a deeper text explanation.*
 
 ![](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube.gif?raw=true)
 
