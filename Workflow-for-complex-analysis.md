@@ -24,7 +24,7 @@ In this way, the answer to three scientific questions can be easily extracted:
 
 **Farseer-NMR** can perform full analysis over the three axes in a single calculation run.
 
-![](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube.gif?raw=true)
+
 
 
 
