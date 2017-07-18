@@ -15,26 +15,12 @@ Farseer-NMR loads the whole input dataset to a single digital object, a [numpy](
 
 ## Reading the data
 
-The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that were not posed in the initial experimental dataset. In the above example, the protein **P** was assayed against different ligands at different temperatures, though the underlying questions is always the same, how the concentration of ligand affects the state of **P**? This corresponds to slicing the data along the *x axis*. Having the data stacked into the Farseer-NMR Cube, without further experiments, and in a *single click*, we can query it to two additional questions, by slicing along the *y* and *z* axes. In total, just by stacking the data side by side in a 5D matrix we can extract the answer to three scientific relevant questions that are hidden in the data:
+The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that were not posed in the initial experimental dataset. In the above example, the protein **P** was assayed against different ligands at different temperatures; though, the underlying questions is always the same, *how the concentration of ligand affects the state of **P**?* This corresponds to slicing the data along the *x axis*. Without further experiments, and in a *single click*, we can query the data to two additional questions, by slicing the Farseer-NMR Cube along the *y* and *z* axes. Following this procedure, we can fix two points in two given axes (say x=**R2** and z=**T2**) and slice along the third axis (y) to generate single 1D-vectors of 2D-NMR peaklists. These vectors are, and can be treated as, independent titrations. In total, just by stacking the data side by side in a 5D matrix, we can extract the answer to three scientific relevant questions that are hidden in the data:
 
 x. How does the system evolves with the increase in *ligand concentration*?  
 y. How does the system evolves with the *ligand nature*?  
 z. How does the system evolves with variations in *temperature*? 
 
-Following this procedure, we can fix two points in two given axes and slice along the third to generate single 1D-vectors of 2D-NMR peaklists. These vectors are, and can be treated as, independent titrations. In this way, out of 12 experimentally acquired titrations, *Farseer-NMR can extract up to 47 *in silico* generated titrations* by combining the different experimental variables. 
-
-To each titration extracted, Farseer-NMR executes the [whole analysis workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow), where restraints are calculated and data are plotted.
+In this way, out of the 12 experimentally acquired titrations obtained [in our example], *Farseer-NMR can extract up to 47 *in silico* generated titrations* by combining the different experimental variables. To each titration extracted, Farseer-NMR executes the [whole analysis workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow), where restraints are calculated and data are plotted.
 
 <img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_workflow.gif?raw=true" width=400>
-
-In this way, the answer to three scientific questions can be easily extracted:  
-1. How does the system evolves with the increase in *ligand concentration*?  
-2. How does the system evolves with the *ligand nature*?  
-3. How does the system evolves with variations in *temperature*?  
-
-**Farseer-NMR** can perform full analysis over the three axes in a single calculation run.
-
-
-
-
-
