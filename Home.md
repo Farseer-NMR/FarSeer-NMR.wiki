@@ -8,7 +8,7 @@ We hope you find here all the necessary information to run, analyse, represent a
 
 * [The basic Farseer-NMR workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
 
-* [Workflow for Multicondition analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Cube)
+* [Workflow for complex analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis)
 
 * [Comparative Analysis]()
 
