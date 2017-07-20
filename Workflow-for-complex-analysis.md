@@ -13,7 +13,7 @@ To freely navigate and explore experimental datasets spanning multiple condition
 
 ## Reading the data
 
-The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the above example](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis/_edit#consider-the-following-example), we can query the dataset to different questions that directly relate to the conditions assayed:
+The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the above example](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis#consider-the-following-example), we can query the dataset to different questions that directly relate to the conditions assayed:
 
 1. *Ligand concentration range:*
    1. Where does the *ligand* bind to the *protein system* **P**?
