@@ -3,7 +3,7 @@
 ### The solution
 ![ok][16] Farseer-NMR is a software package that automatically treats, remediates, calculates and plots NMR data and restraints derived from sequencial experiments which measured the response of a system to a single or multiple correlated variables. The process of handling large amounts of diverse NMR data can be tedious, repetitive, error prone and time-consuming; taking days and even weeks in some cases. Farseer-NMR removes the tedium, minimises the effect of human error and reduces the time burden to seconds/minutes.
 ### How?
-Farseer-NMR uses higher-dimensional [Python 3][1] [Numpy][2]/[Pandas][3] arrays to deconvolute complex NMR data into simpler parts which are straightforwardly analysed and represented in a human-readable manner and without information loss. 
+![cube][17] Farseer-NMR uses higher-dimensional [Python 3][1] [Numpy][2]/[Pandas][3] arrays to deconvolute complex NMR data into simpler parts which are straightforwardly analysed and represented in a human-readable manner and without information loss. 
 ### What else?
 ![coffe][14] We have implemented the most common (and some not so common) calculation routines (PRE, PCS, CSP, ...) and several **publication-quality** plotting templates to improve data representation. Farseer-NMR is written completely in Python and can read the most common NMR peaklist formats: [Ansig][4], [NmrDraw][5], [NmrView][6], [CYANA][7], [XEASY][8], [Sparky][9] and [CcpNmr Analysis 2.4][10] via simple drag-and-drop import. The graphical interface is written using the most up-to-date version of [PyQt][11], [PyQt v5.8][12], and its modular code base enables facile extension.
 
@@ -23,3 +23,4 @@ Farseer-NMR uses higher-dimensional [Python 3][1] [Numpy][2]/[Pandas][3] arrays 
 [14]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/Cup-o-coffee-simple.png?raw=true
 [15]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/problem.png?raw=true
 [16]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/ok.png?raw=true
+[17]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_representation.png?raw=true
