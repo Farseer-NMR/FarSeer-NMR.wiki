@@ -29,6 +29,7 @@ We hope you find here all the necessary information to run, analyse, represent a
 
 ## Miscellaneous
 
+* [Warnings, Errors and Troubleshooting (WET) lits](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List)
 * FAQ
 * The Team
 * How to cite
