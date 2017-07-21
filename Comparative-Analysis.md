@@ -1,4 +1,4 @@
-Once you have understood the [basic Farseer-NMR Workflow][2] and how multi-variate complex data is decomposed by Farseer-NMR using multi-dimensional arrays ([Workflow for Complex Analysis][1] wiki page) you can dive into the **Comparative Analysis**. :-)
+Once you have read through the [basic Farseer-NMR Workflow][2] and how multi-variate complex data is decomposed by Farseer-NMR using multi-dimensional arrays ([Workflow for Complex Analysis][1] wiki page) you can dive into the **Comparative Analysis**. :-)
 
 # The concept of Comparative Analysis
 
@@ -43,7 +43,7 @@ You can read [here][4] on how the comparative analysis is stored in the hard dis
 
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis
-[2]:
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy#hierarchy-on-comparative-analysis
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Full-Comparative-Analysis-Description
