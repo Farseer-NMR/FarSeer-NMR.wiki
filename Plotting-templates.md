@@ -1,4 +1,4 @@
-<div style="text-align: justify">
+<p style="text-align: center;">
 
 # The plots
 
