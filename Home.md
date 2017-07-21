@@ -4,7 +4,7 @@ We hope you find here all the necessary information to run, analyse, represent a
 
 ## Understanding Farseer-NMR
 
-* [What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR%3F)
+* [What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR)
 
 * [The basic Farseer-NMR workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
 
