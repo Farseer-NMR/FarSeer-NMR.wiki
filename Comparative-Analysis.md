@@ -24,14 +24,27 @@ Following the above example, the generated data can be compared along the **y** 
 
 ### Comparing along Y
 
-Farseer-NMR comparison analysis generates stacked plots along the **y** axis for **each** of the points in the **x** axis with the results **previously** generated along the **x** dimension (ligand concentration). Confusing? Lets try to illustrate it.
+Farseer-NMR comparison analysis generates stacked plots along the **y** axis for **each** of the points in the **x** axis with the results obtained **previously** along the **x** dimension (ligand concentration). Confusing? Lets try to illustrate it.
+
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_y.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_y.png?raw=true" width=200></a>
+
+**Important** Comparing along **y** is different from analysing an experimental series along the **y** axis!
+
+### Comparing for each dimension/experimental variable?
+
+Not to overload this wikipage, deeper information about the comparison architecture is been split in different pages:
+
+* [A fully featured example][5] where the three Farseer-NMR Cube axes are analysed with respective comparisons.
+* How the comparison algorythm creates a new *pseudo* dimension to represent [the evolution of a paramagnetic system][6].
 
 ### Where are the comparative results stored?
 
-You can read on how the comparative results are stored [here][4].
+You can read [here][4] on how the comparative analysis is stored in the hard disk.
 
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis
 [2]:
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy#hierarchy-on-comparative-analysis
+[5]:
+[6]:
