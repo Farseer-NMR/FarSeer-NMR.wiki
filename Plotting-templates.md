@@ -1,5 +1,3 @@
-<p style="text-align: center;">
-
 # The plots
 
 Farseer-NMR contains a set of plotting templates that represent the calculated data in an organized, simple and **publication-ready** manner. There plots that represent commonly used styles and other which we have specially implemented and developed to improve data representation.
