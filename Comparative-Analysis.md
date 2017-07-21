@@ -46,5 +46,5 @@ You can read [here][4] on how the comparative analysis is stored in the hard dis
 [2]:
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy#hierarchy-on-comparative-analysis
-[5]:
+[5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Full-Comparative-Analysis-Description
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-cases-of-Paramagnetic-NMR-restraints

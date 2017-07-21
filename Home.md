@@ -27,10 +27,9 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
   * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
   * [The &#916;PRE case](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
 
-* A list of deeper technical explanations
-
 ## Miscellaneous
 
+* [A list of deeper technical explanations](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations)
 * [Warnings, Errors and Troubleshooting (WET) lits](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List)
 * FAQ
 * The Team
