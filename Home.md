@@ -12,7 +12,7 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 * [Workflow for complex analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis)
 
-* [Comparative Analysis]()
+* [Comparative Analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Comparative-Analysis)
 
 * [Axes Restrictions]()
 
