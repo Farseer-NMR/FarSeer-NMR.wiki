@@ -26,7 +26,7 @@ Following the above example, the generated data can be compared along the **y** 
 
 Farseer-NMR *comparative analysis* generates stacked plots along the **y** axis for **each** of the points in the **x** axis with the results obtained **previously** along the **x** dimension (ligand concentration). Confusing? Lets try to illustrate it.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_scheme_y.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_scheme_y.png?raw=true" width=500></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_scheme_y.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_scheme_y.png?raw=true" width=700></a>
 
 **Important** Comparing along **y** is different from analysing an experimental series along the **y** axis!
 
