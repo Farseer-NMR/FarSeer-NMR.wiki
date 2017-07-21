@@ -10,7 +10,7 @@ Once you have understood the [basic Farseer-NMR Workflow][2] and how multi-varia
 
 > The protein **P** was investigated against five progressive concentrations of two similar, yet now equal, ligands (**L1** and **L2**), at 298K. The Farseer-NMR Cube of this data set has the following scheme:
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_1.png?raw=true"></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_1.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_comparison_1.png?raw=true" width=400></a>
 
 > the **z** dimension contains only one point (298K), and therefore can be disconsidered *(though tecnically it exists)*. Lets consider the user wants to analyse the two experimental series for **L1** and **L2** only along the Cube **x** axis, that is, along the increase of ligand concentration. In this case, two folders containing the respective results for **L1** and **L2** are generated ([further reading on folder organization][3]) with all the tables and plots required by the user.
 
