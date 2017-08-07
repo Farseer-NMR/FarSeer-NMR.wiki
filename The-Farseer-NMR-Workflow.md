@@ -13,7 +13,7 @@ The Farseer-NMR workflow can be summarized in three main steps:
 
 All Farseer-NMR calculations are based on the residue information encoded along rows, each row contains all the information for a given residue. In the input format (CCPNMR version 2), the residue number and type informations are concatenated in a single column (*Assign F1*), it is therefore necessary to split this information first. Prior to any operation, Farseer-NMR creates three additional columns (*Res#*, *1-letter*, *3-letter*) to store information on the residue number, 1-letter and 3-letters aminoacid codes.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=600></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=400></a>
 
 ## Populating Peaklists Dataframes
 
