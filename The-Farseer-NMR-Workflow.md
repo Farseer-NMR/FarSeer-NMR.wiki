@@ -44,6 +44,10 @@ As described in [analysing a titration experiment](https://github.com/joaomcteix
 
 # Plotting the results
 
-Farseer-NMR contains a set of publication-quality plotting templates to represent the calculated data. For each titration analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements. Read further on [how are Farseer-NMR results organized](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results) and about the [plotting templates available](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates).
+Farseer-NMR contains a set of publication-quality plotting templates to represent the calculated data. For each titration analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements. 
+
+* Continue reading about the [plotting templates available](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
+* Continue reading about the [Farseer-NMR complex analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis) algorythm
+* Continue reading about [how the Farseer-NMR results are organized](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results).
 
 
