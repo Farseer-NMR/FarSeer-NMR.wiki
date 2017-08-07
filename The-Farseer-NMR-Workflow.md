@@ -13,11 +13,11 @@ The Farseer-NMR workflow can be summarized in three main steps:
 
 All Farseer-NMR calculations are based on the residue information encoded along rows, each row contains all the information for a given residue. In the input format (CCPNMR version 2), the residue number and type informations are concatenated in a single column (*Assign F1*), it is therefore necessary to split this information first. Prior to any operation, Farseer-NMR creates three additional columns (*Res#*, *1-letter*, *3-letter*) to store information on the residue number, 1-letter and 3-letters aminoacid codes.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=400></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=600></a>
 
 ## Populating Peaklists Dataframes
 
-Farseer-NMR was thought and designed to analyse series of NMR experiments that follow an instrisinc experimental logic, where there the first peaklist is the reference spectrum and the others represent the evolution of the sample with the change of a variable. Under these lines, Farseer-NMR receives has input peaklists in the format of *.csv* files being the first the reference to each all others are compared.
+Farseer-NMR was thought and designed to analyse series of NMR experiments that follow an instrisinc experimental logic, where there the first peaklist is the reference spectrum and the others represent the evolution of the sample with the change of a variable. Under these lines, Farseer-NMR receives input peaklists in the format of *.csv* files, being the first the reference to each all others are compared.
 
 <!---
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png?raw=true" width=700></a>
@@ -27,7 +27,7 @@ Farseer-NMR was thought and designed to analyse series of NMR experiments that f
 
 ### Identifying the *unassigned* and *lost* residues
 
-NMR peaklists derived from experimental series greatly deviate from ideality: **1)** not every residue in the protein has a peak entry in the peaklists (*unassigned residues*) and **2)** peaks are *lost* along the titration experiment which results in peaklists files with different sizes, i.e. different number of rows. This difference in size greatly difficults the direct and straightforward analysis of the peaklists files in traditional plotting tools, *because rows identity won't match when comparing row by row*. The first task of Farseer-NMR is to format all the input peaklists to the same size by adding *dummy* rows to represent the *unassigned* and *lost* peaks and finally sorting them. Measured and *dummy* rows are identified in the newly generated column *Peak Status* where residues (rows) are tagged either by *measured*, *lost* or *unassigned* accordingly. *Lost* residues are identified by comparing a peaklist with the reference one, while *unassigned* residues are (optionally) identified by comparing all the peaklists to a [.fasta file]().
+NMR peaklists derived from experimental series greatly deviate from ideality: **1)** not every residue in the protein has a peak entry in the peaklists (*unassigned residues*) and **2)** peaks are *lost* along the experimental series which results in peaklists files with different sizes, i.e. different number of rows. This difference in size greatly difficults the direct and straightforward analysis of the peaklists files in traditional plotting tools, *because rows identity won't match when comparing row by row*. The second task of Farseer-NMR is to format all the input peaklists to the same size by adding *dummy* rows that represent the *unassigned* and *lost* peaks and finally sorting them. Measured and *dummy* rows are identified in a newly generated column *Peak Status* where residues (rows) are tagged either by *measured*, *lost* or *unassigned* accordingly. *Lost* residues are identified by comparing a peaklist with the reference one, while *unassigned* residues are (optionally) identified by comparing all the peaklists to a [.fasta file]().
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_lost.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_lost.png?raw=true" width=600></a>
 
@@ -35,7 +35,7 @@ NMR peaklists derived from experimental series greatly deviate from ideality: **
 
 # Performing the Calculations
 
-As described in [analysing a titration experiment](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow#the-concept-of-analysing-a-titration-experiment), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-required restraints. The results are added as columns in the parsed peaklists, which are exported at the end of the calculation altogether. Farseer-NMR can calculate:
+[As described](), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-requested restraints. The results are added to columns in the parsed peaklists, which are exported at the end of the calculation altogether. Farseer-NMR can calculate:
 
 *follow the links for further explanation*
 1. Chemical shift perturbations (CSP) for each nuclei
