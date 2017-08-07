@@ -7,17 +7,15 @@ The Farseer-NMR workflow can be summarized in three main steps:
 2. analyses the progression of NMR observables along a series of experiments calculating the derived restraints
 3. represents the results in convenient plots and parsed data tables.
 
-# Formatting Peaklits
-
 ## Extracts and Adds Assignment Information
 
 All Farseer-NMR calculations are based on the residue information encoded along rows, each row contains all the information for a given residue. In the input format (CCPNMR version 2), the residue number and type informations are concatenated in a single column (*Assign F1*), it is therefore necessary to split this information first. Prior to any operation, Farseer-NMR creates three additional columns (*Res#*, *1-letter*, *3-letter*) to store information on the residue number, 1-letter and 3-letters aminoacid codes.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=400></a>
 
-## Populating Peaklists Dataframes
+## Analysing an Experimental Series
 
-Farseer-NMR was thought and designed to analyse series of NMR experiments that follow an instrisinc experimental logic, where there the first peaklist is the reference spectrum and the others represent the evolution of the sample with the change of a variable. Under these lines, Farseer-NMR receives input peaklists in the format of *.csv* files, being the first the reference to each all others are compared.
+Farseer-NMR was thought and designed to analyse series of NMR experiments that follow an instrisinc experimental logic, where there the first peaklist is the reference spectrum and the others represent the evolution of the sample with the change of a variable. Under these lines, Farseer-NMR receives input peaklists in the format of *.csv* files, being the first the reference to each all others are compared to.
 
 <!---
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/titration-scheme.png?raw=true" width=700></a>
@@ -33,9 +31,9 @@ NMR peaklists derived from experimental series greatly deviate from ideality: **
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_unassigned.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_unassigned.png?raw=true" width=400></a>
 
-# Performing the Calculations
+## Performing the Calculations
 
-[As described](), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-requested restraints. The results are added to columns in the parsed peaklists, which are exported at the end of the calculation altogether. Farseer-NMR can calculate:
+[As described](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow#analysing-an-experimental-series), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-requested restraints. The results are added to columns in the parsed peaklists, which are exported at the end of the calculation altogether. Farseer-NMR can calculate:
 
 *follow the links for further explanation*
 1. Chemical shift perturbations (CSP) for each nuclei
@@ -44,7 +42,7 @@ NMR peaklists derived from experimental series greatly deviate from ideality: **
 3. Intensity rations
 4. [&#916;PRE](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
 
-# Plotting the results
+## Plotting the results
 
 Farseer-NMR contains a set of publication-quality plotting templates to represent the calculated data. For each titration analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements. 
 
