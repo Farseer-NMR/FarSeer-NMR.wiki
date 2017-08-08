@@ -10,9 +10,9 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 * [The Farseer-NMR Data Structure][12]
 
-* [The basic Farseer-NMR workflow][2]
+* [Multidimensional Analysis Workflow][3]
 
-* [Workflow for complex analysis][3]
+* [The Farseer-NMR Analysis Routines][2]
 
 * [Comparative Analysis][4]
 
@@ -38,8 +38,8 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 * How to cite
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR
-[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow
-[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-routines
+[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/multidimensional-analysis-workflow
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Comparative-Analysis
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
