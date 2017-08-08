@@ -94,3 +94,5 @@ CSPs Scatter Plot | Full Picture representing the whole protein
 Following the idea of the Chemical Shift Scatter Plot, the *Flower* plot amasses all that information on a single plot. The spreading of the chemical shifts away from the centre resemble a flower petals, allowing to easily discriminate those affected residues and to group them according to their changing nature.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/15N_vs_1H_cs_scatter_flower.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/15N_vs_1H_cs_scatter_flower.png?raw=true" alt="CSP Scatter Subplot" height="400"></a>
+
+* Continue reading about [how the Farseer-NMR results are organized](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results).

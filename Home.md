@@ -6,31 +6,46 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 ## Understanding Farseer-NMR
 
-* [What is Farseer-NMR?](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR)
+* [What is Farseer-NMR?][1]
 
-* [The basic Farseer-NMR workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow)
+* [The Farseer-NMR Data Structure][12]
 
-* [Workflow for complex analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis)
+* [The basic Farseer-NMR workflow][2]
 
-* [Comparative Analysis](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Comparative-Analysis)
+* [Workflow for complex analysis][3]
 
-* [Axes Restrictions]()
+* [Comparative Analysis][4]
 
 ## Technical Documentation
 
 * How to set a calculation
 
+* [Axes Restrictions]()
+
 * Reading the results:
-  * [The *log* file](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file)
-  * [The results' folder hierarchy](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy)
-  * [Reading the results](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results)
-  * [Plotting Templates](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
-  * [The &#916;PRE case](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case)
+  * [The *log* file][5]
+  * [The results' folder hierarchy][6]
+  * [Reading the results][7]
+  * [Plotting Templates][8]
+  * [The &#916;PRE case][9]
 
 ## Miscellaneous
 
-* [A list of deeper technical explanations](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations)
-* [Warnings, Errors and Troubleshooting (WET) lits](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List)
+* [A list of deeper technical explanations][10]
+* [Warnings, Errors and Troubleshooting (WET) lits][11]
 * FAQ
 * The Team
 * How to cite
+
+[1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow
+[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Workflow-for-complex-analysis
+[4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Comparative-Analysis
+[5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file
+[6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
+[7]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results
+[8]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates
+[9]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case
+[10]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations
+[11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
+[12]:www.google.com

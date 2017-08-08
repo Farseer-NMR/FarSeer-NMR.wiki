@@ -36,3 +36,6 @@ As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond
 For each experimental set extracted, Farseer-NMR executes the [whole analysis workflow](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow), where restraints are calculated and data are plotted.
 
 <img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_workflow.gif?raw=true" width=400>
+
+* Continue reading about the [plotting templates available](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates)
+* Continue reading about [how the Farseer-NMR results are organized](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results).
