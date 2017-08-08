@@ -32,15 +32,33 @@ The great advantage of having the whole experimental dataset in a single digital
 3. *Temperature variations:*
    1. How does the *temperature* affects the binding profiles of the ligand library?
    
-Therefore, Farseer-NMR analyses every series of experiments that can be generated from alternating combinations of the Cube’s *x*, *y* and *z* experimental variables. A calculation/plotting output is generated for each series analysed.
+As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond to the progression along the three experimental assayed conditions and, therefore, we can explore the above cited questions by slicing the cube along the different axes, where **1**, **2** and **3** correspond to **x**, **y** and **z**, respectively. Following this rationale, we can fix two points in two given axes (say x=**C2** and z=**T2**) and slice along the third axis (**y**) to generate single 1D-vectors of 2D-NMR peaklists. These vectors are, indeed, independent series of experiments that are defined by the variation of a condition with the other 2 variables fixed at a value/condition. In this way, out of the 12 experimentally acquired series that relate to the ligand concentration (4x3, in our example), *Farseer-NMR can extract up to 47* in silico *generated experimental series* that result from the different combinations of the experimental variables:
+
+* 4x3 (ligand concentration)
+* 3x5 (ligand nature)
+* 5x4 (temperature dependence)
+
+## Navigating Farseer-NMR Cube's Axes
+
+The implemented workflow sequentially generates experimental series out of the Farseer-NMR's Cube that result from all possible combinations of *x*, *y* and *z*, when two axes' datapoints are kept constant and evolution along the remaining axis is considered.
+
+### Evolution along the x axis
+
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true" width=600></a>
+
+### Evolution along the y axis
+
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true" width=600></a>
+
+### Evolution along the z axis
+
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true" width=600></a>
 
 ## How are experimental series analysed?
 
-A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself, this is common to every [Farseer-NMR Analysis routine][4].
+A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself. And, for each series, a corresponding output folder is generated with all the Farseer-NMR output results as described in the [analysis routines][4] section.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=500></a>
-
-## Navigating Farseer-NMR Cube's Axes
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=600></a>
 
 [1]:http://www.numpy.org/
 [2]:http://pandas.pydata.org/
