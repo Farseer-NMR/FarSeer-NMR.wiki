@@ -12,9 +12,8 @@ The above experimental setup embodies a set of 12 experimental series which resu
 
 To freely navigate and explore experimental datasets spanning multiple conditions, Farseer-NMR loads the whole input data to a single digital object, a Python [Numpy][1]/[Pandas][2] **five-dimensional array**; which, for the sake of simplicity, can be visualized as a cube made of 2D data points, where the three-dimensional axes of the cube (*x*, *y*, *z*) are the experimental variables ([in our example][3], *ligand concentration*, *ligand nature* and *temperature range*), and each data point is a 2D-NMR peaklist with the respective rows (residues) and columns (experimental observables) extracted from the user preferred NMR analysis suite. We have called this object the **Farseer-NMR Cube**. Dimensions can have any number of data points. We will see later that, data can be accessed freely and combined in any desired manner to generate diverse series that encode the answer to different experimental questions.
 
-![The Farseer-NMR Cube][4]
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube.png?raw=true"></a>
 
 [1]:http://www.numpy.org/
 [2]:http://pandas.pydata.org/
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/the-farseer-nmr-datastructure#consider-the-following-example
-[4]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube.png?raw=true
