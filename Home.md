@@ -38,8 +38,8 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 * How to cite
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/What-is-Farseer-NMR
-[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-routines
-[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/multidimensional-analysis-workflow
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines
+[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Multidimensional-Analysis-Workflow
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Comparative-Analysis
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-log-file
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
@@ -48,4 +48,4 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [9]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case
 [10]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations
 [11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
-[12]:www.google.com
+[12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
