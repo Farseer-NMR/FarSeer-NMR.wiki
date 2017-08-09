@@ -1,6 +1,6 @@
 # Introduction
 
-The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the above example][1], we can query the dataset different questions that directly relate to the conditions assayed:
+The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the previous example][1], we can query the dataset different questions that directly relate to the conditions assayed:
 
 1. *Ligand concentration range:*
    1. Where does the *ligand* bind to the *protein system* **P**?
