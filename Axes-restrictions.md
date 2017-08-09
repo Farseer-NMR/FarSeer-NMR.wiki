@@ -6,7 +6,7 @@ Axes can take any number of points.
 
 **Any kind of variable can be analysed in any of the different axes,** though some *buts* apply.
 
-# Current data analysis restrictions
+# Current axes restrictions
 
 ## Data fitting
 
