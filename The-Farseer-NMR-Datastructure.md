@@ -14,7 +14,7 @@ To freely navigate and explore experimental datasets spanning multiple condition
   
 Dimensions can have any number of data points. We will see later that, data can be accessed freely and combined in any desired manner to generate diverse series that encode the answer to different experimental questions.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube.png?raw=true" width=600></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube_vertical.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube_vertical.png?raw=true" width=700></a>
 
 ##### Continue reading...
 
