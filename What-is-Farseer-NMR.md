@@ -12,7 +12,9 @@
 ### What else?
 ![coffe][14] We have implemented the most common (and some not so common) calculation routines (PRE, PCS, CSP, ...) and several **publication-quality** plotting templates to improve data representation. Farseer-NMR is written completely in Python and can read the most common NMR peaklist formats: [Ansig][4], [NmrDraw][5], [NmrView][6], [CYANA][7], [XEASY][8], [Sparky][9] and [CcpNmr Analysis 2.4][10] via simple drag-and-drop import. The graphical interface is written using the most up-to-date version of [PyQt][11], [PyQt v5.8][12], and its modular code base enables facile extension.
 
-Read next... [The Farseer NMR Workflow][18]
+##### Continue reading...
+
+[The Farseer-NMR Datastructure][18]
 
 [1]:https://www.python.org/
 [2]:http://www.numpy.org/
@@ -31,4 +33,4 @@ Read next... [The Farseer NMR Workflow][18]
 [15]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/problem.png?raw=true
 [16]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/ok.png?raw=true
 [17]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/cube_representation.png?raw=true
-[18]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow
+[18]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
