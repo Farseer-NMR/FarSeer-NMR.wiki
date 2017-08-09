@@ -38,7 +38,7 @@ The implemented workflow sequentially generates experimental series out of the F
 
 ## How are experimental series analysed?
 
-A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself. And, for each series, a corresponding output folder is generated with all the Farseer-NMR output results as described in the [analysis routines][2] section.
+A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself. And, **for each series**, a corresponding output folder is generated with all the Farseer-NMR output results as described in the [analysis routines][2] section.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=700></a>
 
