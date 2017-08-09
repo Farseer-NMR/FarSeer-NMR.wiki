@@ -20,7 +20,7 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 * How to set a calculation
 
-* [Axes Restrictions]()
+* [Axes Restrictions][13]
 
 * Reading the results:
   * [The *log* file][5]
@@ -49,3 +49,4 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [10]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations
 [11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
+[13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions
