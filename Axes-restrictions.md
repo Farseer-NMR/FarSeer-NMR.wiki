@@ -6,13 +6,15 @@ Axes can take any number of points.
 
 **Any kind of variable can be analysed in any of the different axes,** though some *buts* apply.
 
-# Data fitting
+# Current data analysis restrictions
+
+## Data fitting
 
 Farseer-NMR allows fitting of data evolution, for instance to calculate affinity constants over a ligand concentration range. Read about available data fitting [in this page][4].  
 
 Data fitting is only available along the *x* axis. Though it is possible to set a concentration range series along *y* and *z* and perform all the [analysis routines][5], data fittin algorythms are not availabe over these axes.
 
-# Different sample constructs
+## Different sample constructs
 
 A possible experimental variable may be protein constructs of different nature. For example:
 
@@ -22,7 +24,7 @@ Conceptually it would be the same to simply swap the axes and place the concentr
 
 FASTA files are read only on the *y* axis, but, nevertheless, *y* can take any kind of variable.
 
-# Paramagnetic NMR Analysis
+## Paramagnetic NMR Analysis
 
 The paramagnetic NMR investigation of a system, a series of ligand concentration range against a protein, is actually composed of of two series: a *diamagnetic* and a *paramagnetic*, where the first serves as reference to the latter. *Dia* and *para* series would fit as datapoints of a second axis where the *concentration range* would fit the first axis, say *x* as in the previous example.
 
