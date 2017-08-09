@@ -1,4 +1,4 @@
-# Analysis Workflow
+# Introduction
 
 The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the above example][1], we can query the dataset different questions that directly relate to the conditions assayed:
 
@@ -20,27 +20,31 @@ As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond
 * 3x5 (ligand nature)
 * 5x4 (temperature dependence)
 
-## Navigating Farseer-NMR Cube's Axes
+# Navigating Farseer-NMR Cube's Axes
 
 The implemented workflow sequentially generates experimental series out of the Farseer-NMR's Cube that result from all possible combinations of *x*, *y* and *z*, when two axes' datapoints are kept constant and evolution along the remaining axis is considered.
 
-### Evolution along the x axis
+## Evolution along the x axis
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true" width=600></a>
 
-### Evolution along the y axis
+## Evolution along the y axis
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true" width=500></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true" width=600></a>
 
-### Evolution along the z axis
+## Evolution along the z axis
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true" width=500></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true" width=600></a>
 
 ## How are experimental series analysed?
 
 A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself. And, for each series, a corresponding output folder is generated with all the Farseer-NMR output results as described in the [analysis routines][2] section.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=500></a>
+<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=700></a>
+
+##### Continue reading...
+
+[The Farseer-NMR Analysis Routines][2]
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/the-farseer-nmr-datastructure#consider-the-following-example
-[2]:
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines
