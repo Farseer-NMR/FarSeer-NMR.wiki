@@ -21,7 +21,7 @@
 
 9. **There are no files of the file type.** You have asked Farseer to read a certain file type that does not exist in the spectra/ folder.
 
-10. **File names do not match.** File names corresponding to the x data points, for example, peaklists .csv files, MUST have the same name in all the y data point folders. Even if files reffer to different concents, names should be normallized to be the same. For example:
+10. **File names do not match.** File names corresponding to the *X* data points, for example, peaklists .csv files, MUST have the same name in all the y data point folders. Even if files reffer to different concents, names should be normallized to be the same. For example:
 
 ~~~~
     WRONG!
@@ -40,6 +40,29 @@
             L1_2.csv
      298/
         M2/
+            L1_1.csv
+            L1_2.csv
+~~~~
+
+11. **Folder names do not match.** Folder names corresponding to the *Y* data points (for example peaklists .csv files) MUST have the same name in all the *Z* data point folders. For example:
+
+~~~~
+    WRONG!
+     298/
+        298_M1/
+            L1_1.csv
+            L1_2.csv
+     278/
+        278_M1/
+            L1_1.csv
+            L1_2.csv
+     RIGHT!
+     298/
+        M1/
+            L1_1.csv
+            L1_2.csv
+     278/
+        M1/
             L1_1.csv
             L1_2.csv
 ~~~~
