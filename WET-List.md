@@ -23,7 +23,7 @@
 
 10. **File names do not match.** File names corresponding to the x data points, for example, peaklists .csv files, MUST have the same name in all the y data point folders. Even if files reffer to different concents, names should be normallized to be the same. For example:
 
-
+~~~~
     WRONG!
      298/
         M1/
@@ -42,4 +42,4 @@
         M2/
             L1_1.csv
             L1_2.csv
-
+~~~~
