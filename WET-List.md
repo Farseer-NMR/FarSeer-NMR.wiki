@@ -68,3 +68,5 @@
 ~~~~
 
 12. **.fasta files are missing in the input folder tree.** If *Apply FASTA* variable is set to *True*, a .fasta file must exist in each *Y* axis folder. Farseer-NMR found that some .fasta files are missing while others are present. Please look for those missing.
+
+13. **Nothing to do with these files.** File type you tried to read is not compatible with Farseer-NMR. There's nothing to be done with those files. Please select a compatible file type: *.csv* or *.fasta*.
