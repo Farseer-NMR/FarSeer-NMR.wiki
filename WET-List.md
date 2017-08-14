@@ -66,3 +66,5 @@
             L1_1.csv
             L1_2.csv
 ~~~~
+
+12. **.fasta files are missing in the input folder tree.** If *Apply FASTA* variable is set to *True*, a .fasta file must exist in each *Y* axis folder. Farseer-NMR found that some .fasta files are missing while others are present. Please look for those missing.
