@@ -20,3 +20,26 @@
 8. **Files are missing in the input folder tree.** Farseer assumes that when analysing different titrations together, those are related. Therefore the same number of files (data points) should be given for every condition. For example, there should be the same number of peaklists (.csv files) in each subfolder, as well as the same subfolder tree should be maintained under spectra/.
 
 9. **There are no files of the file type.** You have asked Farseer to read a certain file type that does not exist in the spectra/ folder.
+
+10. **File names do not match.** File names corresponding to the x data points, for example, peaklists .csv files, MUST have the same name in all the y data point folders. Even if files reffer to different concents, names should be normallized to be the same. For example:
+
+
+    WRONG!
+     298/
+        M1/
+            M1_L1_1.csv
+            M1_L1_2.csv
+     298/
+        M2/
+            M2_L1_1.csv
+            M2_L1_2.csv
+     RIGHT!
+     298/
+        M1/
+            L1_1.csv
+            L1_2.csv
+     298/
+        M2/
+            L1_1.csv
+            L1_2.csv
+
