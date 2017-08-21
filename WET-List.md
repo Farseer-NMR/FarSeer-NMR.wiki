@@ -78,3 +78,5 @@ Use the following header:
 15. **Missing tag position.** The tag position should be writen as header of the \*.pre file containing the information on theoretical PRE data. Header format should be, e.g. residue 40: *#40*.
 
 16. **Unexistent reference residue.** The residue you have selected to use as reference for chemical shift correction does not exist or is *unassigned* or *lost*. Select a valid residue in the Settings Menu or confirm the usage flag is not activated by mistake.
+
+17. **Unexistent tag residue.** The residue selected for the tag position in the \*.pre file, for theoretical PRE, is not part of the protein sequence.
