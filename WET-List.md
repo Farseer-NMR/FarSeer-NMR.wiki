@@ -70,3 +70,9 @@
 12. **.fasta files are missing in the input folder tree.** If *Apply FASTA* variable is set to *True*, a .fasta file must exist in each *Y* axis folder. Farseer-NMR found that some .fasta files are missing while others are present. Please look for those missing.
 
 13. **Nothing to do with these files.** File type you tried to read is not compatible with Farseer-NMR. There's nothing to be done with those files. Please select a compatible file type: *.csv* or *.fasta*.
+
+14. **Empty Data points.** Farseer-NMR as detected an empty data point in the peaklist files. If you want to add an empty data point from a missing value, please add the header followed by a 'new line' character to that same file.
+Use the following header:
+    Assign F1,Assign F2,Merit,Details,Fit Method,Vol. Method,Number,#,Position F1,Position F2,Height,Volume,Line Width F1 (Hz),Line Width F2 (Hz)
+
+
