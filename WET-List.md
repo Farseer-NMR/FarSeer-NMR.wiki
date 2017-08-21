@@ -75,4 +75,4 @@
 Use the following header:
     Assign F1,Assign F2,Merit,Details,Fit Method,Vol. Method,Number,#,Position F1,Position F2,Height,Volume,Line Width F1 (Hz),Line Width F2 (Hz)
 
-
+15. **Missing tag position.** The tag position should be writen as header of the \*.pre file containing the information on theoretical PRE data. Header format should be, e.g. residue 40: *#40*.
