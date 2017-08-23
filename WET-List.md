@@ -80,3 +80,11 @@ Use the following header:
 16. **Unexistent reference residue.** The residue you have selected to use as reference for chemical shift correction does not exist or is *unassigned* or *lost*. Select a valid residue in the Settings Menu or confirm the usage flag is not activated by mistake.
 
 17. **Unexistent tag residue.** The residue selected for the tag position in the \*.pre file, for theoretical PRE, is not part of the protein sequence.
+
+18. **The .fasta file is shorted than the reference experiment.** Is you have input a FASTA file containing the whole protein sequence, with the intent of identifying the *unassigned* residues, it is expected that the .fasta file has more residue entries than the reference experiment of that series. This is not the case. Confirm that the .fasta file is correct.
+
+19. **Comparing references that do not exist.** The flags expand_lost_yy or expand_lost_zz are activated in the Run Settings. Though, there are is only one datapoint along these axis and, therefore, nothing to compare with. Leaving the flag active won't affect the calculation, though you might want to deactivate it.
+
+20. **Calculation along axis is activated but there are no data points.** You have activated a *calculation axis flag* (x, y or z) but there are no data points along that given axis. The flag may be activated by mistake.
+
+21. **Different .fasta sizes incompatibility.** .fasta files must have the same size, that is, number of rows/residues when analysing Series along the Y axis (which is the axis that receives the .fasta files). Read further [on axes restrictions](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions#different-sample-constructs).
