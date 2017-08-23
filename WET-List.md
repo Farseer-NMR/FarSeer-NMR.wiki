@@ -88,3 +88,5 @@ Use the following header:
 20. **Calculation along axis is activated but there are no data points.** You have activated a *calculation axis flag* (x, y or z) but there are no data points along that given axis. The flag may be activated by mistake.
 
 21. **Different .fasta sizes incompatibility.** .fasta files must have the same size, that is, number of rows/residues when analysing Series along the Y axis (which is the axis that receives the .fasta files). Read further [on axes restrictions](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions#different-sample-constructs).
+
+22. **FASTA file contains number in between the protein's primary sequence.** What else needs to be said? :-)
