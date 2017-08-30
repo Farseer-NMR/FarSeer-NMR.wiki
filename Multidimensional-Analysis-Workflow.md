@@ -16,7 +16,11 @@ The great advantage of having the whole experimental dataset in a single digital
    
 As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond to the progression along the three experimental assayed conditions and, therefore, we can explore the above cited questions by slicing the cube along the different axes, where the above bullets **1**, **2** and **3** correspond to Farseer-NMR Cube's axes **X**, **Y** and **Z**, respectively.  
 
-Following the rationale, we can fix two points in two given axes (say X=**C2** and Z=**T2**) and slice along the third axis (**Y**) to generate a 1D-vector of 2D-NMR peaklists which would corresponding to the experimental series [Z=T2][X=C2][Y=[L1-L4]]. In general terms, we can generate a set of 1D-vectors corresponding to different series along an axis for each combination of the other two axes.  
+## A Series of NMR experiments
+
+A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be *continuous* or *discontinuous* - where the first experiment is the reference to which all the others are consecutively compared to.
+
+Following the above rationale, we can fix two points in two given axes (say X=**C2** and Z=**T2**) and slice along the third axis (**Y**) to generate a 1D-vector of 2D-NMR peaklists which would corresponding to the experimental series [Z=T2][X=C2][Y=[L1-L4]]. In general terms, we can generate a set of 1D-vectors corresponding to different series along an axis for each combination of the other two axes.  
 
 [Following our example][1], out of the 12 experimentally acquired series relating to the progression in ligand concentration (4x3, in our example), *Farseer-NMR can extract up to 47* in silico *generated series of experiments* that result from the different combinations of the other experimental variables:
 
@@ -42,9 +46,9 @@ The implemented workflow sequentially generates *series of experiments* out of t
 
 ## How are experimental series analysed?
 
-A series of NMR experiments is any set of experiments (peaklists) that follow a progressive change of a variable - that can be continuous or discontinuous - where the first experiment is the reference to which all the others are consecutively compared to. The results obtained for the peaklist under analysis are added direcly to the peaklist DataFrame itself. And, **for each series**, a corresponding output folder is generated with all the Farseer-NMR output results as described in the [analysis routines][2] section.
+Experimental series are analysed by comparing each peaklist in the series to the reference peaklist. What is the output of such comparison depends on what is being analysed, normally, calculations along series generate restraints (chemical shift perturbations, intensity rations, etc...) that are plot at the end. The results obtained are stored direcly in the peaklist DataFrame itself. Farseer-NMR contains a set of [analysis routines][2] that can be applied to extract the most out of each series.
 
-<a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/series_analysis.png?raw=true" width=700></a>
+For each series, the output of the analysis is exported to [dedicated folders][4].
 
 ##### Continue reading...
 
@@ -53,3 +57,4 @@ A series of NMR experiments is any set of experiments (peaklists) that follow a 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/the-farseer-nmr-datastructure#consider-the-following-example
 [2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure#the-farseer-nmr-cube
+[4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-results-folder-hierarchy
