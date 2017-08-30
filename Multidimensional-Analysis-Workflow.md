@@ -16,7 +16,7 @@ The great advantage of having the whole experimental dataset in a single digital
    
 As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond to the progression along the three experimental assayed conditions and, therefore, we can explore the above cited questions by slicing the cube along the different axes, where the above bullets **1**, **2** and **3** correspond to Farseer-NMR Cube's axes **X**, **Y** and **Z**, respectively.  
 
-Following the rationale, we can fix two points in two given axes (say X=**C2** and Z=**T2**) and slice along the third axis (**Y**) to generate a 1D-vector of 2D-NMR peaklists which would corresponding to the experimental series [X=**C2**][Z=**T2**][Y=[L1-L4]]. Generally describing, we can generate a set of 1D-vectors corresponding to different series along an axis axis for each combination of the other two axes.  
+Following the rationale, we can fix two points in two given axes (say X=**C2** and Z=**T2**) and slice along the third axis (**Y**) to generate a 1D-vector of 2D-NMR peaklists which would corresponding to the experimental series [Z=T2][X=C2][Y=[L1-L4]]. In general terms, we can generate a set of 1D-vectors corresponding to different series along an axis for each combination of the other two axes.  
 
 [Following our example][1], out of the 12 experimentally acquired series relating to the progression in ligand concentration (4x3, in our example), *Farseer-NMR can extract up to 47* in silico *generated series of experiments* that result from the different combinations of the other experimental variables:
 
