@@ -26,7 +26,7 @@ Following the rationale, we can fix two points in two given axes (say X=**C2** a
 
 # Navigating the Farseer-NMR Cube's Axes
 
-The implemented workflow sequentially generates *series of experiments* out of the Farseer-NMR's Cube that result from all possible combinations of *X*, *Y* and *Z*.
+The implemented workflow sequentially generates *series of experiments* out of the Farseer-NMR's Cube that result from all possible combinations of *X*, *Y* and *Z*, by fixing datapoints at two axes and extracting the series along the third one.
 
 ## Evolution along the X axis
 
