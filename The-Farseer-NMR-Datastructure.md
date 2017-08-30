@@ -10,9 +10,9 @@ The above experimental setup embodies a set of 12 experimental series which resu
 
 # The Farseer-NMR Cube
 
-To freely navigate and explore experimental datasets spanning multiple conditions, Farseer-NMR loads the whole input data to a single digital object, a Python [Numpy][1]/[Pandas][2] **five-dimensional array**; which, for the sake of simplicity, can be visualized as a cube made of 2D data points, where the three-dimensional axes of the cube (*x*, *y*, *z*) are the experimental variables ([in our example][3], *ligand concentration*, *ligand nature* and *temperature range*), and each data point is a 2D-NMR peaklist (loaded as [pandas.DataFrame][4]) with the respective rows (residues) and columns (experimental observables) extracted from the user preferred NMR analysis suite. We have called this object the **Farseer-NMR Cube**.  
+To freely navigate and explore experimental datasets spanning multiple conditions, Farseer-NMR loads the whole input data to a single digital object, a Python [Numpy][1]/[Pandas][2] **five-dimensional array**; which, for the sake of simplicity, can be visualized as a cube made of 2D data points, where the three-dimensional axes of the cube (*x*, *y*, *z*) are the experimental variables ([in our example][3], *ligand concentration*, *ligand nature* and *temperature range*), and each data point is a 2D-NMR peaklist (loaded as [pandas.DataFrame][4]) with the respective rows referring to the residues and columns to the experimental observables previously extracted from the [user preferred NMR analysis suite][6]. We have named this object the **Farseer-NMR Cube**.  
   
-Dimensions can have any number of data points. We will see later that, data can be accessed freely and combined in any desired manner to generate diverse series that encode the answer to different experimental questions.
+Dimensions can have any number of data points and, [as described][5], they can be accessed and combined freely to generate a panoply series that encode the answer to different experimental questions.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube_vertical.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/farseer_NMR_cube_vertical.png?raw=true" width=700></a>
 
@@ -25,3 +25,4 @@ Dimensions can have any number of data points. We will see later that, data can 
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/the-farseer-nmr-datastructure#consider-the-following-example
 [4]:https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Multidimensional-Analysis-Workflow
+[6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/compatible-peaklist-formats
