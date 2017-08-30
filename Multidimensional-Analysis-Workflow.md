@@ -1,6 +1,6 @@
 # Introduction
 
-The great advantage of having the whole experimental dataset in a single digital object, the Farseer-NMR Cube, is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the previous example][1], we can query the dataset different questions that directly relate to the conditions assayed:
+The great advantage of having the whole experimental dataset in a single digital object, [the Farseer-NMR Cube][3], is that it can be arbitrarily sliced to investigate specific questions that are not limited to the acquisition schedule of the multivariate data. [Following the previous example][1], we can query the dataset different questions that directly relate to the conditions assayed:
 
 1. *Ligand concentration range:*
    1. Where does the *ligand* bind to the *protein system* **P**?
@@ -14,25 +14,29 @@ The great advantage of having the whole experimental dataset in a single digital
 3. *Temperature variations:*
    1. How does the *temperature* affects the binding profiles of the ligand library?
    
-As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond to the progression along the three experimental assayed conditions and, therefore, we can explore the above cited questions by slicing the cube along the different axes, where **1**, **2** and **3** correspond to **x**, **y** and **z**, respectively. Following this rationale, we can fix two points in two given axes (say x=**C2** and z=**T2**) and slice along the third axis (**y**) to generate single 1D-vectors of 2D-NMR peaklists. These vectors are, indeed, independent series of experiments that are defined by the variation of a condition with the other 2 variables fixed at a value/condition. In this way, out of the 12 experimentally acquired series that relate to the ligand concentration (4x3, in our example), *Farseer-NMR can extract up to 47* in silico *generated experimental series* that result from the different combinations of the experimental variables:
+As explained above, the the Farseer-NMR Cube's three-dimensional axes correspond to the progression along the three experimental assayed conditions and, therefore, we can explore the above cited questions by slicing the cube along the different axes, where the above bullets **1**, **2** and **3** correspond to Farseer-NMR Cube's axes **X**, **Y** and **Z**, respectively.  
+
+Following the rationale, we can fix two points in two given axes (say X=**C2** and Z=**T2**) and slice along the third axis (**Y**) to generate a 1D-vector of 2D-NMR peaklists which would corresponding to the experimental series [X=**C2**][Z=**T2**][Y=[L1-L4]]. Generally describing, we can generate a set of 1D-vectors corresponding to different series along an axis axis for each combination of the other two axes.  
+
+[Following our example][1], out of the 12 experimentally acquired series relating to the progression in ligand concentration (4x3, in our example), *Farseer-NMR can extract up to 47* in silico *generated series of experiments* that result from the different combinations of the other experimental variables:
 
 * 4x3 (ligand concentration)
 * 3x5 (ligand nature)
 * 5x4 (temperature dependence)
 
-# Navigating Farseer-NMR Cube's Axes
+# Navigating the Farseer-NMR Cube's Axes
 
-The implemented workflow sequentially generates experimental series out of the Farseer-NMR's Cube that result from all possible combinations of *x*, *y* and *z*, when two axes' datapoints are kept constant and evolution along the remaining axis is considered.
+The implemented workflow sequentially generates *series of experiments* out of the Farseer-NMR's Cube that result from all possible combinations of *X*, *Y* and *Z*.
 
-## Evolution along the x axis
+## Evolution along the X axis
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_x.png?raw=true" width=600></a>
 
-## Evolution along the y axis
+## Evolution along the Y axis
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_y.png?raw=true" width=600></a>
 
-## Evolution along the z axis
+## Evolution along the Z axis
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/navigation_along_z.png?raw=true" width=600></a>
 
@@ -48,3 +52,4 @@ A series of NMR experiments is any set of experiments (peaklists) that follow a 
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/the-farseer-nmr-datastructure#consider-the-following-example
 [2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines
+[3]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure#the-farseer-nmr-cube
