@@ -12,7 +12,7 @@ The Farseer-NMR routines workflow can be summarized in three main steps:
 ## Reading Assignment Information
 
 NMR peaklists are simply tables were rows represent residues and columns contain all the information regarding residue identifications, NMR observables and notes.
-In the Farseer-NMR prefered peaklist format (CCPNMR v2 format), the assigned information is concatenated in a single column (*Assign F1* in the format *1MetH*), it is therefore necessary to split this information first. Three additional columns are created (*Res#*, *1-letter*, *3-letter*) to store information on the residue number, 1-letter and 3-letters aminoacid codes, this information is used to index all the data and resulting calculations.
+In the Farseer-NMR prefered peaklist format ([CCPNMR v2 format][10]), the assigned information is concatenated in a single column (*Assign F1* in the format *1MetH*), it is therefore necessary to split this information first. Three additional columns are created (*Res#*, *1-letter*, *3-letter*) to store information on the residue number, 1-letter and 3-letters aminoacid codes, this information is used to index all the data and resulting calculations.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/peaklist_adding_columns.png?raw=true" width=400></a>
 
@@ -29,24 +29,24 @@ The second task of Farseer-NMR is to identify *lost* residues and consequently f
 
 ## Identifying the *unassigned* residues
 
-This feature is optional and is performed similarly to the identification of the *lost* residues with the exception that all the peaklist in the series (reference included) are compared to a previously loaded [FASTA file][] containing the protein's full primary structure. New rows identify the *unassigned* residues.
+This feature is optional and is performed similarly to the identification of the *lost* residues with the exception that all the peaklist in the series (reference included) are compared to a previously loaded [FASTA file][7] containing the protein's full primary structure. New rows identify the *unassigned* residues.
 
 <a href="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_unassigned.png"><img src="https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/add_unassigned.png?raw=true" width=400></a>
 
 ## Performing the Calculations
 
-[As described](https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Workflow#analysing-an-experimental-series), Farseer-NMR compares each data point (peaklist) to the reference experiment and calculates the user-requested restraints. The results are added to newly generated columns in the peaklists pandas.DataFrames, which are exported altogether at the end of the calculation. Farseer-NMR can calculate:
+Farseer-NMR compares each series data point (peaklist) to the reference experiment and calculates the user-requested restraints. The results are added to newly generated columns in the peaklists pandas.DataFrames, which are exported altogether at the end of the run. Farseer-NMR can calculate:
 
 *follow the links for further explanation*
 1. Chemical shift differences for each nuclei
-2. [Combined Chemical Shift Perturbations (CSP)][]
+2. [Combined Chemical Shift Perturbations (CSP)][8]
 3. Intensity rations
-3. [Data Fitting][]
+3. [Data Fitting][9]
 4. [&#916;PRE][4]
 
 ## Plotting the results
 
-Farseer-NMR contains a [set of publication-quality plotting templates][5] to represent the calculated data. For each titration analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements. 
+Farseer-NMR contains several [publication-quality plotting templates][5] to represent the calculated data. For each series analysed, the calculated restraints can be plot in any and every template available. Each template is highly customizable and aims at adapting the data representation to the different publication requimerements.
 
 ##### Continue reading...
 
@@ -59,3 +59,4 @@ Farseer-NMR contains a [set of publication-quality plotting templates][5] to rep
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results
+[10]:http://www.ccpn.ac.uk/v2-software/downloads/stable
