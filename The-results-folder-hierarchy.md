@@ -11,10 +11,10 @@
 
 The series generated for each axis (*cond* subfolder) are hierarchycally stored according to the data points fixed for each of the other two axes, where the previous axis is parent to the next axis, where the next axis of *X* is *Y* and the previous is *Z*.
 
-> **Some examples:** 
-> the analysis generated for a series of experiments (*increasing ligand concentration*) performed at *298K* for ligand *L1*, will be stored under the following folder tree: *Backbone/Calculations/cond1/298/L1/*.  
-> while for the *298K* for ligand *L2*, the folder would be *Backbone/Calculations/cond1/298/L2/*.  
-> along the Y axis, for *ratio1* and *278*, *Backbone/Calculations/cond2/ratio1/278/*.  
+**Some examples:**  
+* The analysis generated for a series of experiments (*increasing ligand concentration*) performed at *298K* for ligand *L1*, will be stored under the following folder tree: *Backbone/Calculations/cond1/298/L1/*.
+* For the *298K* for ligand *L2*, the folder would be *Backbone/Calculations/cond1/298/L2/*.
+* Along the Y axis, for *ratio1* and *278*, *Backbone/Calculations/cond2/ratio1/278/*.
 
 Each of these series subfolders store the results generated from the [Farseer-NMR Analysis routines][]. Read further on [how the results are stored][2].
 
@@ -30,8 +30,8 @@ The *Sidechain/* has the same structure of the *Backbone/* folder but stored the
 
 This folder has an additional initial subfolder, named *C1*, *C2* or *C3*, respectively to the *X*, *Y* and *Z* axes. These folders represent the *axis along which* the **calculations** were performed. Inside, you find *cond1/*, *cond2/* and *cond3/* folders corresponding to *the axes along which* the **comparisons** were performed.
 
-> **Example:**  
-> Calculations performed along the *X* axis and compared along the *Y* axis are stored under: *Backbone/Comparisons/C1/cond2/*
+**Example:**  
+* Calculations performed along the *X* axis and compared along the *Y* axis are stored under: *Backbone/Comparisons/C1/cond2/*
 
 Recall each comparison is by itself a series of experiments. Therefore under these folder hierarchy you will find the that series are organized in the same scheme as described above for the Calculation folder. Following *Backbone/Comparisons/C1/cond2/* there is a *previous axis*//*next axis* folder tree where series along these axes are stored. Bellow a descriptive picture where, *3D_comparisons* is the main *Run* folder, *r1* is the first data point along the *X* axis and *278K* is the first data point along the *Z* axis. *r2* and *r3* are other datapoints along *X* axis and *298K* is the other datapoint long the *Z* axis. This series runs along the *Y* axis data points.
 
