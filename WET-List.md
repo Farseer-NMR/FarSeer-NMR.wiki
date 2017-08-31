@@ -1,3 +1,11 @@
+# Introduction
+
+Before or during the calculation run, Farseer-NMR tries to identify possible mistakes introduced by the user that could give rise to wrong analysis results or program crashes. *Mistakes* can be of several nature, for example, wrong input data format or wrong feature selection. 
+
+When an error is spot, a short message rises explaining the issue identified, the run is consequently paused or aborted. Each issue is identified by a **WET** number to each the user should refer to (in the list bellow) for detailed explanation on how to solve it.
+
+*The WET list does not follow an order or any kind.*  
+
 # Warnings, Errors and Troubleshooting (WET) list
 
 1. **The *PRE Analysis* flag is set to *True* but other flags upon which it fully or partially depends are set to *False*.**
