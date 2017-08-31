@@ -18,4 +18,4 @@ There are many flavours discussing which values should $\alpha$ take [1][1], bei
 [2]:
 [3]:
 [4]:
-[5]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CodeCogsEqn.png
+[5]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/CodeCogsEqn.png?raw=true

@@ -58,4 +58,5 @@ Farseer-NMR contains several [publication-quality plotting templates][5] to repr
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results
+[8]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Combined-Chemical-Shift-Perturbations
 [10]:http://www.ccpn.ac.uk/v2-software/downloads/stable
