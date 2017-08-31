@@ -18,20 +18,24 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 ## Technical Documentation
 
-* How to set a calculation
-
 * [Axes Restrictions][13]
 
-* Reading the results:
-  * [The *log* file][5]
-  * [The results' folder hierarchy][6]
-  * [Reading the results][7]
-  * [Plotting Templates][8]
-  * [The &#916;PRE case][9]
+* How to set a calculation
+
+## Results and output
+
+* [The *log* file][5]
+
+* [Folders hierarchy][6]
+
+* [Reading the results][7]
+
+* [Plotting Templates][8]
+
+* [The &#916;PRE case][9]
 
 ## Miscellaneous
 
-* [A list of deeper technical explanations][10]
 * [Warnings, Errors and Troubleshooting (WET) lits][11]
 * FAQ
 * The Team
@@ -46,7 +50,6 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [7]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results
 [8]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates
 [9]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Delta-PRE-case
-[10]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Deeper-Explanations
 [11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
 [13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions
