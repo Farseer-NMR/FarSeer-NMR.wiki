@@ -1,4 +1,4 @@
-Farseer-NMR outputs all the operations performed in real time to the `Terminal` window and, at the end of the calculations, to a text log file which follows [Markdown syntax](https://en.wikipedia.org/wiki/Markdown).
+Farseer-NMR prints to the `Terminal` the progression of the run showing in detail all the performed operations. At the end, the full log is exported to an external file in [Markdown syntax](https://en.wikipedia.org/wiki/Markdown).
 
 **Example of a farseer_log.md file:**
 
