@@ -59,4 +59,5 @@ Farseer-NMR contains several [publication-quality plotting templates][5] to repr
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Plotting-templates
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Reading-the-results
 [8]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Combined-Chemical-Shift-Perturbations
+[9]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Data-fit
 [10]:http://www.ccpn.ac.uk/v2-software/downloads/stable
