@@ -20,8 +20,7 @@ In the Farseer-NMR prefered peaklist format ([CCPNMR v2 format][10]), the assign
 
 Along experimental series, it is common that peaks desappear either because of linewidth broadening or because tracking becomes impossible due to overlap, in consequence, peaklists along series differ in size, i.e. different number of rows. We commonly designate desappearing peaks as *lost* peaks, and those are important to identify as they are information rich.   
 
-    **Technical note:**
-    The difference in peaklists size greatly difficults the direct and straightforward analysis of the peaklists files in traditional plotting tools, *because rows identity won't match when comparing row by row*.
+**Technical note:** The difference in peaklists size greatly difficults the direct and straightforward analysis of the peaklists files in traditional plotting tools, *because rows identity won't match when comparing row by row*. This issue had previously to be handled mannually, while now Farseer-NMR does it automatically.
 
 The second task of Farseer-NMR is to identify *lost* residues and consequently format all the input peaklists to the same size by comparing the peaklist datapoints to the reference. New rows are added for each *lost* residue found and a newly generated *Peak Status* column tags residues by *measured* or *lost* accordingly to their nature. Other columns are filled with user defined default values or numpy.nan values.
 
