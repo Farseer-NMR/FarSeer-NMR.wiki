@@ -37,7 +37,8 @@ This folder has an additional initial subfolder, named *C1*, *C2* or *C3*, respe
 **Example:**  
 * Calculations performed along the *X* axis and compared along the *Y* axis are stored under: *Backbone/Comparisons/C1/cond2/*
 
-Recall that each comparison is by itself a series of experiments. Therefore under these folder hierarchy you will find the that series are organized in the same scheme as described above for the *Calculations/* folder. The *Backbone/Comparisons/C1/cond2/* structure is followed by a *<previous axis>*/*<next axis>*/*<[results][2]>* folder tree where series along these axes are stored. Bellow a descriptive picture where, *3D_comparisons* is the main *Run* folder, *r1* is the first data point along the *X* axis and *278K* is the first data point along the *Z* axis. *r2* and *r3* are other datapoints along *X* axis and *298K* is the other datapoint long the *Z* axis. This series runs along the *Y* axis data points.
+Recall that each comparison is by itself a series of experiments. Therefore under these folder hierarchy you will find the that series are organized in the same scheme as described above for the *Calculations/* folder. The *Backbone/Comparisons/C1/cond2/* structure is followed by a 
+*<previous axis>* / *<next axis>* / *<[results][2]>* folder tree where series along these axes are stored. Bellow a descriptive picture where, *3D_comparisons* is the main *Run* folder, *r1* is the first data point along the *X* axis and *278K* is the first data point along the *Z* axis. *r2* and *r3* are other datapoints along *X* axis and *298K* is the other datapoint long the *Z* axis. This series runs along the *Y* axis data points.
 
 ![][6]
 
