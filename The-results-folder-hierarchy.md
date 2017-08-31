@@ -1,5 +1,13 @@
-# The *Backbone/* folder...
-... is created in the main calculation folder and separate the results obtained for backbone atoms and those of side-chains atoms (if present). Farseer-NMR separates these two types of results because, by experience, concatenating results for backbone atoms and side-chains atoms inside the same tables and plots results in awkward representations.
+# The main Run folder...
+
+... is the folder that contains the *spectra/* folder (which contains all the input peaklists) and is where where all the Farseer-NMR generated output will be stored:
++ copy of the version used
++ copy of the user defined variables
++ log file
++ folder where results are stored
+
+# The *Backbone/* and *Sidechains/* folders...
+... are created in the main calculation folder and separate the results obtained for backbone atoms and those of side-chains atoms (if present). Farseer-NMR separates these two types of results because, by experience, concatenating results for backbone atoms and side-chains atoms inside the same tables and plots results in awkward representations. Both folders have the same internal hierarchy.
 
 ## The *Calculations/* folder...
 ... appears under *Backbone/* or *Sidechains/* folders and stores the results generated for the different series sets analysed along each [Farseer-NMR Cube][1] axis (condition).
@@ -20,20 +28,16 @@ Each of these series subfolders store the results generated from the [Farseer-NM
 
 ![Example of a Farseer-NMR calculation folder][4]
 
-# The *Sidechain/* folder...
+## Comparisons Folder
 
-The *Sidechain/* has the same structure of the *Backbone/* folder but stored the results only for the Sidechains peaks. Farseer-NMR separates these two types of results because, by experience, concatenating results for backbone atoms and side-chains atoms inside the same tables and plots results in awkward representations.
+*Comparisons/* folder is present at the same hierarchycal level as the *Calculations/* folder, stored under *Backbone/* (or *Sidechain/*), and stores the output from the [Comparative Analysis][5] method.
 
-# Comparisons Folder
-
-*Comparisons/* folder is stored under *Backbone/* (or *Sidechain/*) and stores the analysis from the [Comparative Analysis][5] method.
-
-This folder has an additional initial subfolder, named *C1*, *C2* or *C3*, respectively to the *X*, *Y* and *Z* axes. These folders represent the *axis along which* the **calculations** were performed. Inside, you find *cond1/*, *cond2/* and *cond3/* folders corresponding to *the axes along which* the **comparisons** were performed.
+This folder has an additional initial subfolder, named *C1*, *C2* or *C3*, respectively to the *X*, *Y* and *Z* axes. These folders represent the *axis along which* the **calculations** were previously performed. Inside, there are *cond1/*, *cond2/* and *cond3/* folders corresponding to *the axes along which* the **comparisons** were performed.
 
 **Example:**  
 * Calculations performed along the *X* axis and compared along the *Y* axis are stored under: *Backbone/Comparisons/C1/cond2/*
 
-Recall each comparison is by itself a series of experiments. Therefore under these folder hierarchy you will find the that series are organized in the same scheme as described above for the Calculation folder. Following *Backbone/Comparisons/C1/cond2/* there is a *previous axis*//*next axis* folder tree where series along these axes are stored. Bellow a descriptive picture where, *3D_comparisons* is the main *Run* folder, *r1* is the first data point along the *X* axis and *278K* is the first data point along the *Z* axis. *r2* and *r3* are other datapoints along *X* axis and *298K* is the other datapoint long the *Z* axis. This series runs along the *Y* axis data points.
+Recall that each comparison is by itself a series of experiments. Therefore under these folder hierarchy you will find the that series are organized in the same scheme as described above for the *Calculations/* folder. Following *Backbone/Comparisons/C1/cond2/* there is a *previous axis*//*next axis*/[results][2] folder tree where series along these axes are stored. Bellow a descriptive picture where, *3D_comparisons* is the main *Run* folder, *r1* is the first data point along the *X* axis and *278K* is the first data point along the *Z* axis. *r2* and *r3* are other datapoints along *X* axis and *298K* is the other datapoint long the *Z* axis. This series runs along the *Y* axis data points.
 
 ![][6]
 
