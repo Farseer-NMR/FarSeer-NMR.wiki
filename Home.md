@@ -56,4 +56,4 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
 [13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions
 [14]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/How-to-set-a-calculation-Run
-[15]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/gui/images/splash-screen.png?raw=true
+[15]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/splash-screen_doc.png?raw=true
