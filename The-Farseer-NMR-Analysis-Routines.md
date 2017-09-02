@@ -13,7 +13,7 @@ The Farseer-NMR routines workflow can be summarized in three main steps:
 
 For the sake of clarity the present section is explained at the level of this wiki page. However there is a tecnical considation that should be cared about if you wish to fully understand the core of Farseer-NMR workflow.  
 
-The following subsections [Reading Assignment Information][], [Identifying the *lost* residues][], [Identifying the *unassigned* residues][], are actually performed before the creation of the [Farseer-NMR Cube] and while the peaklists are still organized hierarchycally in the [PeakList Tree][].
+The following subsections [Reading Assignment Information][13], [Identifying the *lost* residues][14], [Identifying the *unassigned* residues][15], are actually performed before the creation of the [Farseer-NMR Cube] and while the peaklists are still organized hierarchycally in the [PeakList Tree][16].
 
 Therefore, the following routines serve two purposes:
 
@@ -81,3 +81,7 @@ Farseer-NMR contains several [publication-quality plotting templates][5] to repr
 [10]:http://www.ccpn.ac.uk/v2-software/downloads/stable
 [11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-restrictions#different-sample-constructs
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/How-to-set-a-calculation-Run#expanding-lost-residues-to-other-dimensions
+[13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines#reading-assignment-information
+[14]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines#identifying-the-lost-residues
+[15]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Analysis-Routines#identifying-the-unassigned-residues
+[16]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/How-to-set-a-calculation-Run#setting-up-the-experimental-tree---peaklist-selection-tab
