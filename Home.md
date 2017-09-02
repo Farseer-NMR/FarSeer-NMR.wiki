@@ -20,7 +20,7 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 
 * [Axes Restrictions][13]
 
-* How to set a calculation
+* [How to set a calculation Run][14]
 
 ## Results and output
 
@@ -53,3 +53,4 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [11]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
 [13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions
+[14]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/How-to-set-a-calculation-Run

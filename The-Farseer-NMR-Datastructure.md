@@ -26,3 +26,4 @@ Dimensions can have any number of data points and, [as described][5], they can b
 [4]:https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html
 [5]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Multidimensional-Analysis-Workflow
 [6]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/compatible-peaklist-formats
+[7]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure#the-farseer-nmr-cube
