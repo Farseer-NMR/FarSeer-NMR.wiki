@@ -1,3 +1,5 @@
+![][15]
+
 **Welcome to the FarSeer-NMR wiki!**
 
 Farseer-NMR was developed to improve and facilitate the analysis of BioMolecular NMR data derived from proteins or DNA investigations. Taking a series of 2D-NMR peaklists, automatic analysis, calculation and representation of the results in publication-quality plots is possible thanks to Farseer-NMR. You won't need to spend more days of meticulous work in spreadsheets or obviate part of your results because of complexity. Farseer-NMR presents a straightforward manner to extract the most out of your data.
@@ -54,3 +56,4 @@ This Wiki page is intended to explain how Farseer-NMR conceptually works, the te
 [12]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/The-Farseer-NMR-Datastructure
 [13]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Axes-Restrictions
 [14]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/How-to-set-a-calculation-Run
+[15]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/gui/images/splash-screen.png?raw=true
