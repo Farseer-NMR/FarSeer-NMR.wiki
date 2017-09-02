@@ -57,7 +57,7 @@ Farseer-NMR compares each series data point (peaklist) to the reference experime
 *follow the links for further explanation*
 1. Chemical shift differences for each nuclei
 2. [Combined Chemical Shift Perturbations (CSP)][8]
-3. Intensity rations
+3. Intensity ratios
 3. [Data Fitting][9]
 4. [&#916;PRE][4]
 
