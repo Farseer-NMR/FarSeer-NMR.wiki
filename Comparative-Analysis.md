@@ -2,7 +2,7 @@ Once you have read through the [Farseer-NMR Datastrucure][2] and how multivariab
 
 # The concept of Comparative Analysis
 
-**Comparative Analysis** does not generate new data. Instead, it consists in parsing algorythms that reorganize the Farseer-NMR results differently.
+**Comparative Analysis** does *not* generate new data. Instead, it consists in parsing algorythms that reorganize the Farseer-NMR results differently.
 
 *Latter, we will see that comparative analysis in fact generates additional pseudo dimensions in the [Farseer-NMR Cube][2] that are essential to analyse paramagnetic derived restraints.*
 
