@@ -140,4 +140,4 @@ Use the following header:
 
 #### WET#22
 
-**FASTA file contains number in between the protein's primary sequence.** What else needs to be said? :-)
+**FASTA file contains residue numbers (first or last) in between the protein's primary sequence.** Which would lead to protein truncation because FASTA numeration overwrites that of original peaklists.
