@@ -141,3 +141,7 @@ Use the following header:
 #### WET#22
 
 **FASTA file contains residue numbers (first or last) in between the protein's primary sequence.** Which would lead to protein truncation because FASTA numeration overwrites that of original peaklists.
+
+#### WET#23
+
+Select one of the available fitting options. See the [Documentation file](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf).
