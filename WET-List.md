@@ -145,3 +145,13 @@ Use the following header:
 #### WET#23
 
 Select one of the available fitting options. See the [Documentation file](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf).
+
+#### WET#24
+
+**Farseer-NMR could not reindex this peaklist.** This may be due to different situations. Reported situations are:
+1. Sorting peaklist rows by residue number fails due to duplicated residue. In other words, there are more than one peaks (rows) that are assigned to the same residue. For example:
+
+`14,13,9.50727,123.51900, 81SerH, 81SerN,1.53193e+06,5.61533e+07,62.14512,49.65150,1.00000,None,parabolic,peak fit`
+`15,13,9.50737,123.52000, 81SerH, 81SerN,1.53193e+06,5.61533e+07,62.14512,49.65150,1.00000,None,parabolic,peak fit`
+
+Only one entry is allowed per residue, that is, residue numeration (81 in this case) cannot be repeated. Duplicated entries may be originated from multiple peaks sharing the same assignment in the analysis project. You can remove the extra line in the .csv directly or remove the peak itself in the analysis project.
