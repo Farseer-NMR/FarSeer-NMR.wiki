@@ -158,4 +158,4 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 
 #### WET#25
 
-**Chemical shift values do not match dimension.** This occurs when proton and nitrogen dimensions are swapped, resulting in "Position F1" and "Assign F1" columns referent to Nitrogen nuclei instead of Proton nuclei and _vice-versa_. Farseer-NMR requires that Proton is set to the F1 name and Nitrogen to F2. You can simple rename the column names, "Position F1"<->"Position F2" and "Assign F1"<->"Assign F2", regardless of their position.
+**Chemical shift values do not match dimension.** This occurs when proton and nitrogen dimensions are swapped, resulting in "Position F1" and/or "Assign F1" columns referent to Nitrogen nuclei instead of Proton nuclei and _vice-versa_. Farseer-NMR requires that Proton is set to the F1 name and Nitrogen to F2. You can simple rename the column names, "Position F1"<->"Position F2" and "Assign F1"<->"Assign F2", regardless of their position in the table.
