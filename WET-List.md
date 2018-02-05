@@ -155,3 +155,7 @@ Select one of the available fitting options. See the [Documentation file](https:
 `15,13,9.50737,123.52000, 81SerH, 81SerN,1.53193e+06,5.61533e+07,62.14512,49.65150,1.00000,None,parabolic,peak fit`
 
 Only one entry is allowed per residue, that is, residue numeration (81 in this case) cannot be repeated. Duplicated entries may be originated from multiple peaks sharing the same assignment in the analysis project. You can remove the extra line in the .csv directly or remove the peak itself in the analysis project.
+
+#### WET#25
+
+**Chemical shift values do not match dimension.** This occurs when proton and nitrogen dimensions are swapped, resulting in "Position F1" and "Assign F1" columns referent to Nitrogen nuclei instead of Proton nuclei and _vice-versa_. Farseer-NMR requires that Proton is set to the F1 name and Nitrogen to F2. You can simple rename the column names, "Position F1"<->"Position F2" and "Assign F1"<->"Assign F2", regardless of their position.
