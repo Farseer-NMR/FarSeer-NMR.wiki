@@ -16,6 +16,6 @@ Farseer-NMR was developed to improve and facilitate the analysis of large and mu
 [2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/splash-screen_doc.png?raw=true
-[5]:www.google.com
+[5]:https://groups.google.com/forum/#!forum/farseer-nmr
 [6]:https://www.researchgate.net/project/Farseer-NMR-automatic-treatment-and-plotting-of-large-scale-NMR-titration-data
 [7]:https://twitter.com/farseer_nmr
