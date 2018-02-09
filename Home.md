@@ -10,7 +10,7 @@ Farseer-NMR was developed to improve and facilitate the analysis of large and mu
 * How to cite
 * [Mailing list][5]
 * [Research Gate][6]
-* [@Twitter][6]
+* [@Twitter][7]
 
 [1]:https://github.com/joaomcteixeira/FarSeer-NMR/releases
 [2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
@@ -18,4 +18,4 @@ Farseer-NMR was developed to improve and facilitate the analysis of large and mu
 [4]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/images/splash-screen_doc.png?raw=true
 [5]:www.google.com
 [6]:https://www.researchgate.net/project/Farseer-NMR-automatic-treatment-and-plotting-of-large-scale-NMR-titration-data
-[6]:https://twitter.com/farseer_nmr
+[7]:https://twitter.com/farseer_nmr
