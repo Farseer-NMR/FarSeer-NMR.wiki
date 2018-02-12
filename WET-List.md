@@ -159,3 +159,13 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 #### WET#25
 
 **Chemical shift values do not match dimension.** This occurs when proton and nitrogen dimensions are swapped, resulting in "Position F1" and/or "Assign F1" columns referent to Nitrogen nuclei instead of Proton nuclei and _vice-versa_. Farseer-NMR requires that Proton is set to the F1 name and Nitrogen to F2. You can simple rename the column names, "Position F1"<->"Position F2" and "Assign F1"<->"Assign F2", regardless of their position in the table.
+
+### WET#27
+
+**Required HEX colour.** Parameters that configure for generating colour gradients require that initial and end colours are input in the JSON config file as HEX code. The Farseer-NMR GUI already saves colours for these parameters in HEX code, if you are encountering this error most likely is because the colours in these parameters were manually configured and do not match the requirements. Please review them, these are:
+- ["dpre_osci_settings"]["color_init"]
+- ["dpre_osci_settings"]["color_end"]
+- ["cs_scatter_settings"]["mk_start_color"] 
+- ["cs_scatter_settings"]["mk_end_color"]
+- ["cs_scatter_flower_settings"]["mk_start_color"] 
+- ["cs_scatter_flower_settings"]["mk_end_color"]
