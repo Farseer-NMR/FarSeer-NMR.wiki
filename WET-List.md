@@ -169,3 +169,7 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 - ["cs_scatter_settings"]["mk_end_color"]
 - ["cs_scatter_flower_settings"]["mk_start_color"] 
 - ["cs_scatter_flower_settings"]["mk_end_color"]
+
+#### WET#28
+
+**Peaklists proposed for series along an axis have different lengths.** Farseer-NMR can only generate series with peaklists of the same length, i.e. number for rows or number of residue entries. The most common occurrence of this error is when analysing along Y or Z and NO FASTA file was given or the flags `applyFASTA`, `expand_lost_yy` and `expand_lost_zz` were not activated, leading to hanging residues (rows) in certain peaklists that were not added across the series or dataset. `expand_lost_yy` and `expand_lost_zz` flags can be activated under the GUI menu _Search for lost residues across axes_. Consider that if you are analysing paramagnetic NMR data, `expand_lost_zz` flag should be set to true in order to identify those residues that were _lost_ beyond detection just by the addition of the paramagnetic tag. The same principle applies when comparing different constructs (of the same length) along the Y axis, although in this case, a missing .fasta file is the most probable reason to raise WET#28.
