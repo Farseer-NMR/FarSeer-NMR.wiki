@@ -44,7 +44,7 @@ When an error is spot, a short message rises explaining the issue identified, th
 
 #### WET#9
 
-**There are no files of the <file type>.** You have asked Farseer-NMR to read a certain file type that does not exist in the spectra/ folder.
+**There are no files of the type _file type_.** You have asked Farseer-NMR to read a certain file type that does not exist in the spectra/ folder.
 
 #### WET#10
 
