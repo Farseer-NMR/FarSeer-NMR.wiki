@@ -160,6 +160,10 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 
 **Chemical shift values do not match dimension.** This occurs when proton and nitrogen dimensions are swapped, resulting in "Position F1" and/or "Assign F1" columns referent to Nitrogen nuclei instead of Proton nuclei and _vice-versa_. Farseer-NMR requires that Proton is set to the F1 name and Nitrogen to F2. You can simple rename the column names, "Position F1"<->"Position F2" and "Assign F1"<->"Assign F2", regardless of their position in the table.
 
+#### WET#26
+
+**Loading NmrView/NmrDraw peaklists require additional information.** These two peaklist formats lack information on the residue types and only have residue number information. Therefore, Farseer-NMR requires the input of a FASTA file to correctly parse these peaklists. Even if the usage of the FASTA file is not selected for the calculation process a file should be input. Input of a FASTA file in this case should be done the same way as for any other situation, under the FASTA submenu. Additionally, you should introduce the correct FASTA starting number otherwise correct linking of the residue number with the residue nature will fail. If you want then to use the FASTA file during your run, simply check the `Apply FASTA` box.
+
 #### WET#27
 
 **Required HEX colour.** Parameters that configure for generating colour gradients require that initial and end colours are input in the JSON config file as HEX code. The Farseer-NMR GUI already saves colours for these parameters in HEX code, if you are encountering this error most likely is because the colours in these parameters were manually configured and do not match the requirements. Please review them, these are:
