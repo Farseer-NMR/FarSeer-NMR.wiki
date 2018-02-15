@@ -177,3 +177,9 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 #### WET#28
 
 **Peaklists proposed for series along an axis have different lengths.** Farseer-NMR can only generate series with peaklists of the same length, i.e. number for rows or number of residue entries. The most common occurrence of this error is when analysing along Y or Z and NO FASTA file was given or the flags `applyFASTA`, `expand_lost_yy` and `expand_lost_zz` were not activated, leading to hanging residues (rows) in certain peaklists that were not added across the series or dataset. `expand_lost_yy` and `expand_lost_zz` flags can be activated under the GUI menu _Search lost residues across axes_. Consider that if you are analysing paramagnetic NMR data, `expand_lost_zz` flag should be set to true in order to identify those residues that were _lost_ beyond detection just by the addition of the paramagnetic tag. The same principle applies when comparing different constructs (of the same length) along the Y axis, although in this case, a missing .fasta file is the most probable reason to raise WET#28.
+
+#### WET#29
+**Misleading characters in peaklist.** In order to avoid parsing errors, Farseer-NMR searches for the presence of misleading characters in the peaklists. Those may come from the most varied reasons. Typos and the presence of unassigned rows are the most common. There are two different specificacions:
+* Assign F1 and Assign F2 columns allow only digit chars. WET is risen whenever regex `\W` is found.
+* Other float containing columns are scanned for `\W` except `+` and `.`.
+Farseer-NMR identifies the presence of those characters but those should be removed manually by the user.
