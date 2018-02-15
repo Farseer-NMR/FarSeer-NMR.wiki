@@ -162,7 +162,7 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 
 #### WET#26
 
-**Loading NmrView/NmrDraw peaklists require additional information.** These two peaklist formats lack information on the residue types and only have residue number information. Therefore, Farseer-NMR requires the input of a FASTA file to correctly parse these peaklists. Even if the usage of the FASTA file is not selected for the calculation process a file should be input. Input of a FASTA file in this case should be done the same way as for any other situation, under the FASTA submenu. Additionally, you should introduce the correct FASTA starting number otherwise correct linking of the residue number with the residue nature will fail. If you want then to use the FASTA file during your run, simply check the `Apply FASTA` box.
+**Loading NmrView/NmrDraw peaklists require additional information.** These two peaklist formats lack information on the residue types and only have residue number information. Therefore, Farseer-NMR requires the selecting of a FASTA file to correctly parse these peaklists. In this cases, even if you don't want to expand the peaklists to a whole FASTA sequence (to identify the unassigned residues), a file should be selected to allow peaklist parsing. Selecting a FASTA file in these cases is be done the same way as for any other situation, under the FASTA submenu. Additionally, you should introduce the correct FASTA starting number, otherwise correct linking of the residue number with the residue nature will fail. If, additionally, you want then to use the FASTA file during your run, simply check the `Apply FASTA` box.
 
 #### WET#27
 
