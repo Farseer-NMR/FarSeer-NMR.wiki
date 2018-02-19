@@ -11,9 +11,10 @@ When an error is spot, a short message rises explaining the issue identified, th
 #### WET#1
 
 **The *PRE Analysis* flag is set to *True* but other flags upon which it fully or partially depends are set to *False*.**
-   a. *PRE Analysis* is only performed over the analysis of condition 3 (z axis), if this flag (do_cond3) is set to *False*, *PRE Analysis* won't be performed.
-   b. *PRE Analysis* is performed on *Height* and/or *Volume* ratio calculations, at least one of those flags should be set *True*.
-   c. *DELTA_PRE Oscilation* maps are only performed on **Comparisons**, *Perform Comparisons* should *True* for this plot to be printed.
+   1. *PRE Analysis* is only performed over the analysis of condition 3 (z axis), if this flag (do_along_z) is set to *False*, *PRE Analysis* won't be performed.
+   2. *PRE Analysis* is performed on *Height* and/or *Volume* ratio calculations, at least one of those flags should be set *True*.
+   3. *DELTA_PRE Oscilation* maps are only performed on **Comparisons**, *Perform Comparisons* should *True* for this plot to be printed.
+   4. Z axis data points folder names must be `dia` and `para` or `00_dia` and `01_para`. Other names are not allowed.
    
 #### WET#2
 **No analysis is activated.** Farseer performs analysis on three different dimensions (conditions) of the input dataset, nevertheless, those analysis routines need to be activated in the farseer_user_variables file using variables *do_cond1*, *do_cond2* and *do_cond3*. If all those variables are set to *False*, parsed peaklists with *lost* and *unassigned* residues identified will be exported but no calculation or plot representation will be performed
