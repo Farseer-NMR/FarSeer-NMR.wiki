@@ -184,3 +184,4 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 * Assign F1 and Assign F2 columns allow only digit chars. WET is risen whenever regex `\W` is found.
 * Other float containing columns are scanned for `\W` except `+` and `.`.
 Farseer-NMR identifies the presence of those characters but those should be removed manually by the user.
+* negative values on Height and Volume. Farseer-NMR cannot yet analyse intensity information from peaks with negative phase. These values should be turned positive.
