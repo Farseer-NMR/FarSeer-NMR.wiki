@@ -1,0 +1,16 @@
+Here you will find a quick list of helpful links.
+
+* [Download latest version][1]
+* [Full Documentation PDF][3]
+* [Warnings, Errors and Troubleshooting (WET) lits][2]
+* How to cite
+* [Mailing list][5]
+* [Research Gate][6]
+* [@Twitter][7]
+
+[1]:https://github.com/joaomcteixeira/FarSeer-NMR/releases
+[2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
+[3]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf
+[5]:https://groups.google.com/forum/#!forum/farseer-nmr
+[6]:https://www.researchgate.net/project/Farseer-NMR-automatic-treatment-and-plotting-of-large-scale-NMR-titration-data
+[7]:https://twitter.com/farseer_nmr
