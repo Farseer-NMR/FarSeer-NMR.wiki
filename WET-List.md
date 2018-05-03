@@ -185,3 +185,7 @@ Only one entry is allowed per residue, that is, residue numeration (81 in this c
 * Other float containing columns are scanned for `\W` except `+` and `.`.
 Farseer-NMR identifies the presence of those characters but those should be removed manually by the user.
 * negative values on Height and Volume. Farseer-NMR cannot yet analyse intensity information from peaks with negative phase. These values should be turned positive.
+
+#### WET#30
+
+**Could not read a peaklist file.** The indicated peaklist has a valid extension though Farseer-NMR could not read it. This is mostly due to a wrong peaklist formatting style. Please review the valid peaklist files under our [Documentation folder](https://github.com/joaomcteixeira/FarSeer-NMR/tree/master/Documentation/Accepted_Peaklists_Formats). This issues may be tricky to solve, please do not hesitate in contacting us through our [mailing list](https://groups.google.com/forum/#!forum/farseer-nmr) for further help.
