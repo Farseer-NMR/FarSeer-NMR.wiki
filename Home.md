@@ -1,7 +1,7 @@
 ### Farseer NMR Helpful links
 Here you will find a quick list of helpful links.
 
-* [Download latest version][1]
+* [Download, Install and Update][1]
 * [Full Documentation PDF][3]
 * [Warnings, Errors and Troubleshooting (WET) lits][2]
 * [How to cite and related publications][8]
@@ -9,7 +9,7 @@ Here you will find a quick list of helpful links.
 * [Research Gate][6]
 * [@Twitter][7]
 
-[1]:https://github.com/joaomcteixeira/FarSeer-NMR/releases
+[1]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/Download,-Install-and-Update
 [2]:https://github.com/joaomcteixeira/FarSeer-NMR/wiki/WET-List
 [3]:https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf
 [5]:https://groups.google.com/forum/#!forum/farseer-nmr
