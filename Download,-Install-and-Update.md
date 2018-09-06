@@ -11,20 +11,20 @@ The easiest way to access the latest version of Farseer-NMR (current daily build
 1. [Install Git in your computer](https://gist.github.com/derhuerst/1b15ff4652a867391f03) (if not yet).
 1. Clone the repository.
     1. In your `Terminal` window, navigate to a folder of your choice and execute the command bellow to copy the current version of Farseer-NMR to your computer:
-        1. `git clone https://github.com/joaomcteixeira/FarSeer-NMR`
+        1. `git clone https://github.com/Farseer-NMR/FarSeer-NMR`
 1. Install the required Python libraries according to this tutorial.
 1. To keep Farseer-NMR updated to the current version simply navigate to the Farseer-NMR folder and execute `git pull`, this will download the latest version.
 
 ## Download the daily build manually
 
-1. Download and extract the compressed file of the latest daily build [here](https://github.com/joaomcteixeira/FarSeer-NMR.git).
+1. Download and extract the compressed file of the latest daily build [here](https://github.com/Farseer-NMR/FarSeer-NMR.git).
 1. Unpack the file in a folder of you convenience
 1. Install the required Python libraries according to this tutorial.
 1. To keep Farseer-NMR updated simply download the compressed file again and *replace* the old files in the Farseer-NMR folder on your computer. Do not delete the previous folder, instead replace the files, otherwise you will have to reconfigure the Python libraries again.
 
 ## Download the stable version
 
-1. Download and extract the compressed file of the latest stable version [here](https://github.com/joaomcteixeira/FarSeer-NMR/releases).
+1. Download and extract the compressed file of the latest stable version [here](https://github.com/Farseer-NMR/FarSeer-NMR/releases).
 1. Unpack the file in a folder of you convenience.
 1. Install the required Python libraries according to this tutorial.
 1. To keep Farseer-NMR updated simply download the compressed file again and *replace* the old files in the Farseer-NMR folder on your computer. Do not delete the previous folder, instead replace the files, otherwise you will have to reconfigure the Python libraries again.
@@ -38,7 +38,7 @@ To install Farseer-NMR firstly:
 1. Follow the Download instructions.
 1. In your Terminal emulator, navigate to the unpacked Farseer-NMR folder.
 1. There are three different ways to install Farseer-NMR according to your system setup, choose the one that is more appropriate for you (see bellow).
-1. After the installation step a `run_farseer.sh` script will be generated, [launch it to run Farseer-NMR](https://joaomcteixeira.github.io/FarSeer-NMR/#Running_Farseer-NMR).
+1. After the installation step a `run_farseer.sh` script will be generated, [launch it to run Farseer-NMR](https://farseer-nmr.github.io/FarSeer-NMR/#Running_Farseer-NMR).
 
 ### Setting up a Miniconda for Farseer-NMR
 
@@ -68,7 +68,7 @@ chmod u+x Linux_install_env.sh
 
 ### Installation for advanced users
 
-If you are an advanced user who is proficient in manually managing your own installed Python libraries, you can get a list of the libraries required to run Farseer-NMR in the architecture respective `spec-files` in the [Documentation folder](https://github.com/joaomcteixeira/FarSeer-NMR/tree/master/Documentation). Afterwards, to create the run_farseer.sh file run:
+If you are an advanced user who is proficient in manually managing your own installed Python libraries, you can get a list of the libraries required to run Farseer-NMR in the architecture respective `spec-files` in the [Documentation folder](https://github.com/Farseer-NMR/FarSeer-NMR/tree/master/Documentation). Afterwards, to create the run_farseer.sh file run:
 
 ```
 ./Linux_install_manual.sh
@@ -85,4 +85,4 @@ Before running Farseer-NMR, please read carefully the Installation section.
 
 ### Running without the GUI
 
-A Farseer-NMR calculation run can be launched without the GUI interface. Nevertheless we advocate the use of the GUI version for all users, advanced and beginners. All implemented and functional features are available through the GUI. We advice the use of the command line version only for developers. Read further in section *III.d* of the [Documentation Manual](https://github.com/joaomcteixeira/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Documentation.pdf).
+A Farseer-NMR calculation run can be launched without the GUI interface. Nevertheless we advocate the use of the GUI version for all users, advanced and beginners. All implemented and functional features are available through the GUI. We advice the use of the command line version only for developers. Read further in section *III.d* of the [Documentation Manual](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Documentation.pdf).
