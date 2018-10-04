@@ -13,7 +13,7 @@ The easiest way to access the latest version of Farseer-NMR (current daily build
     1. In your `Terminal` window, navigate to a folder of your choice and execute the command bellow to copy the current version of Farseer-NMR to your computer:
         1. `git clone https://github.com/Farseer-NMR/FarSeer-NMR`
 1. Install the required Python libraries according to this tutorial.
-1. To keep Farseer-NMR updated to the current version simply navigate to the Farseer-NMR folder and execute `git pull`, this will download the latest version.
+1. To keep Farseer-NMR updated to the latest version simply navigate to the Farseer-NMR folder and execute `git pull`, this will download the latest version.
 
 ## Download the daily build manually
 
