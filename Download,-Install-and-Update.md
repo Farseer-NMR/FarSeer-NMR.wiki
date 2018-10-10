@@ -1,8 +1,8 @@
 _Farseer-NMR runs on [Unix based systems](https://en.wikipedia.org/wiki/Unix). Attempting to run the current version under Windows machines will fail. Farseer-NMR has been built in its entirety using [Python](https://www.python.org/) libraries and we try to keep it up-to-date with the Python community. We expect to expand Farseer-NMR to other platforms soon, stay tuned :-)_
 
-1. [Downloading and Updating](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#Download_and_Updating)
-1. [Installation](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#Installation)
-1. [Running](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#Running_Farseer-NMR)
+1. [Downloading and Updating](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-and-updating)
+1. [Installation](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#installation)
+1. [Running](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-farseer-nmr)
 
 
 # Download and Updating
