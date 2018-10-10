@@ -1,6 +1,6 @@
 Thanks for using Farseer-NMR!
 
-**Please cite our original article:**
+**Please cite our original article:**  
 [Teixeira, J.M.C., Skinner, S.P., Arbesú, M., Breeze, A.L., Pons, M. J Biomol NMR (2018) 71:1, 1-9. DOI 10.1007/s10858-018-0182-5](https://link.springer.com/article/10.1007/s10858-018-0182-5)
 
 **Publications featuring Farseer-NMR:**
