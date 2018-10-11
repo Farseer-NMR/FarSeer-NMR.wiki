@@ -1,8 +1,15 @@
 _Farseer-NMR runs on [Unix based systems](https://en.wikipedia.org/wiki/Unix). Attempting to run the current version under Windows machines will fail. Farseer-NMR has been built in its entirety using [Python](https://www.python.org/) libraries and we try to keep it up-to-date with the Python community. We expect to expand Farseer-NMR to other platforms soon, stay tuned :-)_
 
 1. [Downloading and Updating](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-and-updating)
+  1. [Cloning](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#cloning-the-running-build-from-the-github-repository-preferred-practice)
+  1. [Manual Download](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-the-running-build-manually)
+  1. [Download Release](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-the-stable-version)
 1. [Installation](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#installation)
+  1. [Anaconda Environment](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#creating-a-dedicated-anaconda-environment)
+  1. [Miniconda](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#setting-up-a-miniconda-for-farseer-nmr)
+  1. [For advanced users](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#installation-for-advanced-users)
 1. [Running](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-farseer-nmr)
+  1. [without the GUI](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-without-the-gui)
 
 
 # Download and Updating
