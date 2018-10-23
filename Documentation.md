@@ -1,4 +1,6 @@
-<span style="color:red">_Farseer-NMR is under strong development: new features will be added and interfaces may change. Please expect changes in this Documentation that will reflect the natural evolution of the program._</span>
+```diff
+- Farseer-NMR is under strong development: new features will be added and interfaces may change. Please expect changes in this Documentation that will reflect the natural evolution of the program.
+``` 
 
 # Index
 
