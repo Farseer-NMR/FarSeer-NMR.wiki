@@ -18,11 +18,11 @@ We are currently migrating our [documentation PDF](https://github.com/Farseer-NM
 
 The Farseer-NMR configuration file is a [JSON](https://en.wikipedia.org/wiki/JSON) file that contains all parameters that setup a run organized in several dictionaries. The file can be edited using the Farseer-NMR user interface (we advise this method), but can be also edited manually using any text editor. Bellow a description of the `default_config.json` file that can be found in the `core` folder (_dictionaries can be found not necessarily in this order_):
 
-## fitting_settings
+## calculation settings
 
-Controls the flow of the calculation run and main operations to be performed on the Farseer-NMR Cube:
+Calculation settings are controlled by the `fitting_settings` dictionary and control the flow of the calculation run and main operations to be performed on the Farseer-NMR Cube:
 
-```json
+```
 "fitting_settings": {
     "do_along_x": true,  # analyse along Farseer-NMR cube X axis.
     "do_along_y": false,  # analyse along Farseer-NMR cube Y axis.
@@ -37,7 +37,7 @@ Controls the flow of the calculation run and main operations to be performed on 
 
 Configures how FASTA files will be read:
 
-```json
+```
 "fasta_settings": {
         "FASTAstart": 1,  # the FASTA sequence starting number (can be negative)
         "applyFASTA": false  # if apply FASTA information to the calculation
@@ -66,7 +66,7 @@ As the name implies sets up general settings of the run `;-)`:
 
 `PosF1_settings`, `PosF2_settings`, `csp_settings`, `Volume_ratio_settings`, `Height_ratio_settings` and `pre_settings` ([10.1016/j.str.2017.02.011](https://linkinghub.elsevier.com/retrieve/pii/S0969-2126(17)30042-4)):
 
-```json
+```
 "csp_settings": {
     "cs_missing": "prev",  # how missing residues will be represented in Bar plots
     "csp_res4alpha": 0.14,  # the default normalization Alpha value to calculate CSPs
@@ -111,6 +111,7 @@ As the name implies sets up general settings of the run `;-)`:
 
 Plotting flags control which plots will be draw for each parameter activated.
 
+```
 "plotting_flags": {
     "do_ext_bar": true,  # Extended Bar plot
     "do_comp_bar": false,  # Compacted Bar plot
@@ -121,6 +122,7 @@ Plotting flags control which plots will be draw for each parameter activated.
     "do_DPRE_plot": false,  # DeltaPRE plot
     "do_heat_map": false  # DeltaPRE Heatmap plot
     }
+```
 
 ## plotting settings
 
@@ -166,7 +168,7 @@ Chemical Shift Scatter Flower is configured by `cs_scatter_flower_settings` dict
 
 The Farseer-NMR experimental setup is configured by the following dictionaries: `peaklists`, `experimental_dataset` and `conditions`. These configure the `Experimental Tree` as displayed in the GUI and are the basis that define how the `spectra` folder will be created. These dictionaries serve only GUI purposes and are not necessary to run Farseer-NMR from the command line; but can, and should, be used for traceability purposes. Find bellow an example:
 
-```json
+```
 "experimental_dataset": {
         "298K": {
             "protein_1": {
@@ -197,7 +199,7 @@ The Farseer-NMR experimental setup is configured by the following dictionaries: 
 
 Lists the .fasta files that will be used for the calculation run if requested. This dictionaries serves only GUI purposes and are not necessary to run Farseer-NMR from the command line; but can, and should, be used for traceability purposes. Find bellow an example (following the example above):
 
-```json
+```
 "fasta_files": {
         "protein_1": "home/user/my_fasta/protein_1.fasta"
         }
@@ -207,7 +209,7 @@ Lists the .fasta files that will be used for the calculation run if requested. T
 
 Lists the .pre files containing the theoretical PRE profile that will be used for the calculation run if requested. This dictionaries serves only GUI purposes and are not necessary to run Farseer-NMR from the command line; but can, and should, be used for traceability purposes. Find bellow an example (following the example above):
 
-```json
+```
 "pre_files": {
         "protein_1": "home/user/my_pre/protein_1.pre"
         }
