@@ -98,11 +98,12 @@ Before running Farseer-NMR, please read carefully the Installation section. Afte
 
 You can run a Farseer-NMR calculation without using the GUI from a previously configured `config.json` file and `spectra` folder. Nevertheless, we advocate the use of the GUI version for all users, advanced and beginners. To execute Farseer-NMR from the command line, proceed as follows:
 
-1. Setup your configuration file mannually.
+1. Setup your configuration file manually.
     1. copy the `default_config.json` file from the `core` folder to the folder where you wish to perform your calculation.
-    1. edit the file with your favourite text editor, the file contains several dictionaries with all the options possible to set up. Find a full description of the `default_config.json` file [here](www.google.com) and alter it accordingly to your needs.
+    1. edit the file with your favourite text editor, the file contains several dictionaries with all the options possible to set up. Find a full description of the `default_config.json` file [here](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-configuration-file) and alter it accordingly to your needs.
 1. Setup the `spectra` folder according to [these instructions](www.google.com).
 1. Execute Farseer-NMR with the following command `./exec_farseer_commandline.sh <CONFIG.JSON> [PATH_TO_SPECTRA_FOLDER]`, where:
     1. `<CONFIG.JSON>` is the path to your configuration file
     1. `[PATH_TO_SPECTRA_FOLDER]` is an optional parameter to identify the path to the `spectra` folder. If not giving Farseer-NMR will look for `spectra_path` parameter in the configuration file, if not present will take the current folder.
-    
+   
+
