@@ -2,6 +2,7 @@
 - Farseer-NMR is under strong development:
 - new features will be added and interfaces may change.
 - Please expect changes in this Documentation as the program naturally evolves.
++ current version: 1.2.8
 ``` 
 
 # Index
