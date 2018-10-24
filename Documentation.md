@@ -25,12 +25,12 @@ Calculation settings are controlled by the `fitting_settings` dictionary and con
 
 ```
 "fitting_settings": {
-    "do_along_x": true,  # analyse along Farseer-NMR cube X axis.
-    "do_along_y": false,  # analyse along Farseer-NMR cube Y axis.
-    "do_along_z": false,  # analyse along Farseer-NMR cube Z axis.
-    "expand_missing_yy": false,  # search for missing residues along Y axis.
-    "expand_missing_zz": false,  # search for missing residues along Z axis.
-    "perform_comparisons": false  # perform stacking comparisons
+    "do_along_x": true,             # analyse along Farseer-NMR cube X axis.
+    "do_along_y": false,            # analyse along Farseer-NMR cube Y axis.
+    "do_along_z": false,            # analyse along Farseer-NMR cube Z axis.
+    "expand_missing_yy": false,     # search for missing residues along Y axis.
+    "expand_missing_zz": false,     # search for missing residues along Z axis.
+    "perform_comparisons": false    # perform stacking comparisons
 }
 ```
 
@@ -40,8 +40,8 @@ Configures how FASTA files will be read:
 
 ```
 "fasta_settings": {
-        "FASTAstart": 1,  # the FASTA sequence starting number (can be negative)
-        "applyFASTA": false  # if apply FASTA information to the calculation
+        "FASTAstart": 1,        # the FASTA sequence starting number (can be negative)
+        "applyFASTA": false     # if apply FASTA information to the calculation
     },
 ```
 
@@ -51,15 +51,15 @@ As the name implies sets up general settings of the run `;-)`:
 
 ```
 "general_settings": {
-        "chimera_att_select_format": ":",  # selection format for the Chimera Attribute Files
-        "fig_dpi": 300,  # figure plot dpis
-        "fig_file_type": "pdf",  # figure plot file type
-        "fig_height": 11.69,  # figure plot height
-        "fig_width": 8.69,  # figure plot width
-        "has_sidechains": false,  # Do your peaklists contain sidechain information?
-        "use_sidechains": false,  # Do you wish to analyse the sidechain information in your peaklists?
-        "output_path": "",  # where the output will be written
-        "spectra_path": ""  # where the spectra folder will be written or loaded
+        "chimera_att_select_format": ":",   # selection format for the Chimera Attribute Files
+        "fig_dpi": 300,                     # figure plot dpis
+        "fig_file_type": "pdf",             # figure plot file type
+        "fig_height": 11.69,                # figure plot height
+        "fig_width": 8.69,                  # figure plot width
+        "has_sidechains": false,            # Do your peaklists contain sidechain information?
+        "use_sidechains": false,            # Do you wish to analyse the sidechain information in your peaklists?
+        "output_path": "",                  # where the output will be written
+        "spectra_path": ""                  # where the spectra folder will be written or loaded
     },
 ```
 
@@ -69,42 +69,42 @@ As the name implies sets up general settings of the run `;-)`:
 
 ```
 "csp_settings": {
-    "cs_missing": "prev",  # how missing residues will be represented in Bar plots
-    "csp_res4alpha": 0.14,  # the default normalization Alpha value to calculate CSPs
-    "csp_res_exceptions": {"G": 0.2},  # exceptions to the general alpha values
-    "calccol_name_CSP": "CSP",  # column name to register the output
-    "calcs_CSP": true,  # flag true/false to execute calculation
-    "yy_label_CSP": "CSPs (ppm)",  # Y axis label in plots
-    "yy_scale_CSP": 0.3  # Y axis scale
+    "cs_missing": "prev",               # how missing residues will be represented in Bar plots
+    "csp_res4alpha": 0.14,              # the default normalization Alpha value to calculate CSPs
+    "csp_res_exceptions": {"G": 0.2},   # exceptions to the general alpha values
+    "calccol_name_CSP": "CSP",          # column name to register the output
+    "calcs_CSP": true,                  # flag true/false to execute calculation
+    "yy_label_CSP": "CSPs (ppm)",       # Y axis label in plots
+    "yy_scale_CSP": 0.3                 # Y axis scale
 },
 "PosF1_settings": {
-    "calccol_name_PosF1_delta": "H1_delta",  # column name to register the output
-    "calcs_PosF1_delta": false,  # flag true/false to execute calculation
-    "yy_label_PosF1_delta": "ppm",  # Y axis label in plots
-    "yy_scale_PosF1_delta": 0.2  # Y axis scale
+    "calccol_name_PosF1_delta": "H1_delta",     # column name to register the output
+    "calcs_PosF1_delta": false,                 # flag true/false to execute calculation
+    "yy_label_PosF1_delta": "ppm",              # Y axis label in plots
+    "yy_scale_PosF1_delta": 0.2                 # Y axis scale
 },
 "PosF2_settings": {
-    "calccol_name_PosF2_delta": "N15_delta",  # column name to register the output
-    "calcs_PosF2_delta": false,  # flag true/false to execute calculation
-    "yy_label_PosF2_delta": "ppm",  # Y axis label in plots
-    "yy_scale_PosF2_delta": 2  # Y axis scale
+    "calccol_name_PosF2_delta": "N15_delta",    # column name to register the output
+    "calcs_PosF2_delta": false,                 # flag true/false to execute calculation
+    "yy_label_PosF2_delta": "ppm",              # Y axis label in plots
+    "yy_scale_PosF2_delta": 2                   # Y axis scale
 },
 "Volume_ratio_settings": {
-    "calccol_name_Volume_ratio": "Vol_ratio",  # column name to register the output
-    "calcs_Volume_ratio": false,  # flag true/false to execute calculation
-    "yy_label_Volume_ratio": "Vi/V0",  # Y axis label in plots
-    "yy_scale_Volume_ratio": 1.1  # Y axis scale
+    "calccol_name_Volume_ratio": "Vol_ratio",   # column name to register the output
+    "calcs_Volume_ratio": false,                # flag true/false to execute calculation
+    "yy_label_Volume_ratio": "Vi/V0",           # Y axis label in plots
+    "yy_scale_Volume_ratio": 1.1                # Y axis scale
 },
 "Height_ratio_settings": {
-    "calccol_name_Height_ratio": "Height_ratio",  # column name to register the output
-    "calcs_Height_ratio": false,  # flag true/false to execute calculation
-    "yy_label_Height_ratio": "Hi/H0",  # Y axis label in plots
-    "yy_scale_Height_ratio": 1.1  # Y axis scale
+    "calccol_name_Height_ratio": "Height_ratio",    # column name to register the output
+    "calcs_Height_ratio": false,                    #flag true/false to execute calculation
+    "yy_label_Height_ratio": "Hi/H0",               # Y axis label in plots
+    "yy_scale_Height_ratio": 1.1                    # Y axis scale
 },
 "pre_settings": {
-    "apply_PRE_analysis": false,  # flag true/false to execute calculation
-    "gauss_x_size": 7,  # the Gaussian window size for PRE smoothed curve
-    "gaussian_stdev": 1  # the standard deviation for PRE smoothed curve
+    "apply_PRE_analysis": false,        # flag true/false to execute calculation
+    "gauss_x_size": 7,                  # the Gaussian window size for PRE smoothed curve
+    "gaussian_stdev": 1                 # the standard deviation for PRE smoothed curve
 },
 ```
 
@@ -114,14 +114,14 @@ Plotting flags control which plots will be draw for each parameter activated.
 
 ```
 "plotting_flags": {
-    "do_ext_bar": true,  # Extended Bar plot
-    "do_comp_bar": false,  # Compacted Bar plot
-    "do_vert_bar": false,  # Vertical Bar Plot
-    "do_res_evo": false,  # Residue Evolution plot
-    "do_cs_scatter": false,  # Chemical Shift Scatter Plot
+    "do_ext_bar": true,             # Extended Bar plot
+    "do_comp_bar": false,           # Compacted Bar plot
+    "do_vert_bar": false,           # Vertical Bar Plot
+    "do_res_evo": false,            # Residue Evolution plot
+    "do_cs_scatter": false,         # Chemical Shift Scatter Plot
     "do_cs_scatter_flower": false,  # Chemical Shift Scatter Flower plot
-    "do_DPRE_plot": false,  # DeltaPRE plot
-    "do_heat_map": false  # DeltaPRE Heatmap plot
+    "do_DPRE_plot": false,          # DeltaPRE plot
+    "do_heat_map": false            # DeltaPRE Heatmap plot
     }
 ```
 
@@ -136,9 +136,9 @@ Bar plots are configured by three dictionaries that share the following hierarch
 ```
 - series_plot_settings
     - bar_plot_settings
-        - extended_bar_settings # Extended Bar plot
-        - compact_bar_settings # Compacted Bar plot
-        - vert_bar_settings # Vertical Bar Plot
+        - extended_bar_settings     # Extended Bar plot
+        - compact_bar_settings      # Compacted Bar plot
+        - vert_bar_settings         # Vertical Bar Plot
 ```
 
 ### Residue Evolution plots
@@ -147,8 +147,8 @@ Residue evolution plots are configured by two dictionaries that share the follow
 
 ```
 - revo_settings
-    - res_evo_settings  # Residue Evolution plot
-    - cs_scatter_settings  # Chemical Shift Scatter Flower plot
+    - res_evo_settings      # Residue Evolution plot
+    - cs_scatter_settings   # Chemical Shift Scatter Flower plot
 ```
 
 ### DeltaPRE plots
