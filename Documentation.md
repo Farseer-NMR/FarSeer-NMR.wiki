@@ -8,12 +8,33 @@
 # Index
 
 1. [Documentation PDF](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#documentation-pdf)
+1. [Running Farseer-NMR](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#running-farseer-nmr)
 1. [The Configuration File](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-configuration-file)
 1. [The spectra folder](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-spectra-folder)
 
 # Documentation PDF
 
 We are currently migrating our [documentation PDF](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf) to this online wiki page. Find in this page the most updated information and in the PDF file all the information that has not yet been covered here.
+
+# Running Farseer-NMR
+
+Before running Farseer-NMR, please read carefully the Installation section. After the installation step two files will be generated: the `run_farseer.sh` (GUI interface) and the `exec_farseer_commandline.sh` (command line based). We strong encourage you to used the GUI, but the command line interface can be very handy as well for advanced users or to repeat a calculation after minor settings changes.
+
+## Running the GUI
+
+To run the Farseer-NMR guided user interface, execute the `run_farseer.sh` file.
+
+## Running command line
+
+You can run a Farseer-NMR calculation without using the GUI from previously configured `config.json` file and `spectra` folder. Nevertheless, we advocate the use of the GUI version for all users, advanced and beginners. To execute Farseer-NMR from the command line, proceed as follows:
+
+1. Setup your configuration file manually.
+    1. copy the `default_config.json` file from the `core` folder to the folder where you wish to perform your calculation.
+    1. edit the file with your favourite text editor, the file contains several dictionaries with all the options possible to set up. Find a full description of the `default_config.json` file [here](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-configuration-file) and alter it accordingly to your needs.
+1. Setup the `spectra` folder according to [these instructions](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-spectra-folder).
+1. Execute Farseer-NMR with the following command `./exec_farseer_commandline.sh <CONFIG.JSON> [PATH_TO_SPECTRA_FOLDER]`, where:
+    1. `<CONFIG.JSON>` is the path to your configuration file
+    1. `[PATH_TO_SPECTRA_FOLDER]` is an optional parameter to identify the path to the `spectra` folder. If not giving Farseer-NMR will look for `spectra_path` parameter in the configuration file, if not present will take the current folder.
 
 # The Configuration File
 
