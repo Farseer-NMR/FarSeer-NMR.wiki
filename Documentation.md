@@ -9,6 +9,7 @@
 
 1. [Documentation PDF](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#documentation-pdf)
 1. [The Configuration File](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-configuration-file)
+1. [The spectra folder](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-spectra-folder)
 
 # Documentation PDF
 
@@ -215,3 +216,58 @@ Lists the .pre files containing the theoretical PRE profile that will be used fo
         }
 ```
 
+# The spectra folder
+
+The `spectra` folder is the folder that contains the input data for Farseer-NMR. This folder should be called `spectra` otherwise Farseer-NMR will not see it. The `spectra` folder contains hierarchic subfolders that configure the dimensions (axes) of the Farseer-NMR Cube.  
+
+The Farseer-NMR guided user interface (GUI) will automatically configure the `spectra` folder according to the defined `Experimental Tree Setup`. However, you may wish to configure the `spectra` folder manually and run Farseer-NMR command line. The `spectra` folder is created by the GUI, and can be manually setup, as follows:
+
+```
+# experimental example
+:3rd (Z) dimension: para and dia (main folders)
+:2nd (Y) dimension: 278K and 298K (subfolders)
+:1st (X) dimension: l1, l2 (peaklist files)
+: fasta files are used (seq.fasta)
+: pre files are used (tag1.pre)
+
+# / character represents a folder
+
+spectra/
+    dia/
+        278K/
+            l1.csv
+            l2.csv
+            seq.fasta
+        298K/
+            l1.csv
+            l2.csv
+            seq.fasta
+    
+    para/
+        278K/
+            l1.csv
+            l2.csv
+            seq.fasta
+            tag1.pre
+        298K/
+            l1.csv
+            l2.csv
+            seq.fasta
+            tag1.pre
+    
+```
+
+*Important considerations:*
+1. data points must have the same name, for example: peaklists `l1.csv` are different in each subfolder because they relate to the different experimental conditions, however they must have the same file name. The same applies for subfolder names of the Y dimension.
+1. peaklist files should be in the CCPNMRv2 format:
+
+```csv
+Number,#,Position F1,Position F2,Assign F1,Assign F2,Height,Volume,Line Width F1 (Hz),Line Width F2 (Hz),Merit,Details,Fit Method,Vol. Method
+1,1,7.541173985596941,103.37071938371595,2IleH,2IleN,9.59625e+06,2.13965e+09,19.97441,12.31768,1.00000,None,parabolic,peak fit
+2,2,6.7857114833946115,120.58007910759581,5LeuH,5LeuN,4.76242e+06,1.27545e+10,30.26231,14.06644,1.00000,None,parabolic,peak fit
+3,3,11.482623595183078,103.74619375150236,6ThrH,6ThrN,2.06871e+07,1.65371e+09,21.10803,11.22444,1.00000,None,parabolic,peak fit
+4,4,11.839501094062008,126.55424173079811,7LeuH,7LeuN,1.29616e+07,1.09318e+09,22.16974,12.20944,1.00000,None,parabolic,peak fit
+ 
+```
+1. If FASTA information is to be used, one `.fasta` file must be given to each Y data point subfolder
+1. If analysing PRE data, one `.pre` file should be given to each Y data point subfolder in the Z datapoint `para` folder.
