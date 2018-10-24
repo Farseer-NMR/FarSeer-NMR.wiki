@@ -18,7 +18,7 @@ We are currently migrating our [documentation PDF](https://github.com/Farseer-NM
 
 # Running Farseer-NMR
 
-Before running Farseer-NMR, please read carefully the Installation section. After the installation step two files will be generated: the `run_farseer.sh` (GUI interface) and the `exec_farseer_commandline.sh` (command line based). We strong encourage you to used the GUI, but the command line interface can be very handy as well for advanced users or to repeat a calculation after minor settings changes.
+Before running Farseer-NMR, please read carefully the [Installation section](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update). After the installation step two files will be generated: the `run_farseer.sh` (GUI interface) and the `exec_farseer_commandline.sh` (command line based). We strong encourage you to used the GUI, but the command line interface can be very handy as well for advanced users or to repeat a calculation after minor settings changes.
 
 ## Running the GUI
 
