@@ -189,3 +189,18 @@ Farseer-NMR identifies the presence of those characters but those should be remo
 #### WET#30
 
 **Could not read a peaklist file.** The indicated peaklist has a valid extension though Farseer-NMR could not read it. This is mostly due to a wrong peaklist formatting style. Please review the valid peaklist files under our [Documentation folder](https://github.com/joaomcteixeira/FarSeer-NMR/tree/master/Documentation/Accepted_Peaklists_Formats). This issues may be tricky to solve, please do not hesitate in contacting us through our [mailing list](https://groups.google.com/forum/#!forum/farseer-nmr) for further help.
+
+# Installation Troubleshooting
+
+## PyQt GUI not launching
+Some users in Linux have experienced the following error:
+```
+This application failed to start because it could not find or load the Qt platform plugin "xcb"
+in "".
+
+Available platform plugins are: minimal, offscreen, xcb.
+
+Reinstalling the application may fix this problem.
+```
+
+**Solution:** add the following to the beginning of your rinning bash script or terminal env: `"LD_LIBRARY_PATH=/usr/lib"`
