@@ -14,6 +14,8 @@ Teixeira, J.M.C., Skinner, S.P., Arbesú, M., Breeze, A.L., Pons, M. **J Biomol 
 * Marimon, O. et. al. (2016). An oxygen-sensitive toxin–antitoxin system. Nature Communications, 7, 13634. [https://doi.org/10.1038/ncomms13634](https://www.nature.com/articles/ncomms13634)
 * Bijlmakers, M.-J., et.al. (2015) A C2HC zinc finger is essential for the RING-E2 interaction of the ubiquitin ligase RNF125. Scientific Reports, 6, 29232. [https://doi.org/10.1038/srep29232](https://www.nature.com/articles/srep29232)
 
+[Farseer-NMR on Google Citations](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2639623686400809983)
+
 # Acknowledgements
 
 The Farseer-NMR Project wans to acknowledge to following people for their contributions to the project:
