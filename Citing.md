@@ -1,3 +1,7 @@
+```
+Updated: December 2018
+```
+
 Thanks for using Farseer-NMR!
 
 # How to Cite
