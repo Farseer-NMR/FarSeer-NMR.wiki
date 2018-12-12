@@ -18,8 +18,8 @@ Many of our workflow lines comply to such strategy, but not all of them do it ye
 
 # Index
 
-1. [Farseer-NMR Code Style](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Guide-to-developers#farseer-nmr-code-style)
 1. [Dependencies](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Guide-to-developers#dependencies)
+1. [Farseer-NMR Code Style](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Guide-to-developers#farseer-nmr-code-style)
 
 # Dependencies
 
