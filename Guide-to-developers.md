@@ -6,7 +6,7 @@ Farseer-NMR version: +1.2.10
 # Hello
 
 The Farseer-NMR team salutes and thanks you for showing interest in contributing to the Farseer-NMR project!  
-You may wish to read the [CONTRIBUTING](https://github.com/Farseer-NMR/FarSeer-NMR/CONTRIBUTING.md) file before proceeding.  
+You may wish to read the [CONTRIBUTING](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/CONTRIBUTING.md) file before proceeding.  
   
 Farseer-NMR was developed to be as modular as our imagination reaches. The core of the Farseer-NMR consists of a workflow that orchestrates the operations to be performed. At the end of each workflow operation line, a list of available routines is presented and, depending on the active flags from user configuration, those routines are executed.
 
