@@ -1,20 +1,19 @@
 ```
 Updated: December 2018
-Farseer-NMR version: +1.2.10
+Farseer-NMR version: +1.3.0
 ```
 
 # Hello!
 
-The Farseer-NMR team salutes and thanks you for showing interest in contributing to the Farseer-NMR project!  
-You may wish to read the [CONTRIBUTING](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/CONTRIBUTING.md) file before continuing.  
+The Farseer-NMR team salutes and thanks you for showing interest in contributing to the Farseer-NMR project! You may wish to read the [CONTRIBUTING](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/CONTRIBUTING.md) file before continuing.  
   
 Farseer-NMR was developed to be as modular as our imagination reaches. The core of the Farseer-NMR consists of a workflow that orchestrates the operations to be performed. At the end of each workflow operation line, a list of available routines is presented and, depending on the active flags from user configuration, those routines are executed.
 
-The idea behind this implementation is such that, if a developer wants to add a new routines to that workflow line she/he just needs to add the new function call to the that list of routines.
+The idea behind this implementation aims at simplifying the most the implementation of new additions. In this way, if a developer wants to add a new routines to a workflow line, she/he just needs to add the new function call to the that list of routines; and define the new function in the proper library.
 
-Many of our workflow lines comply to such strategy, but not all of them do it yet. As the Farseer-NMR code evolves this documentation page will be updated accordingly to provide the guides for developers in the different parts of Farseer-NMR architecture.
+Many of our workflow lines comply with such strategy, but not all of them do it yet. As the Farseer-NMR code evolves this documentation page will be updated accordingly to provide the guides for developers in the different parts of Farseer-NMR architecture.
 
-**IMPORTANT:** Farseer-NMR is evolving fast, expect changes in the code architecture and APIs.
+**IMPORTANT:** Farseer-NMR is evolving fast, expect changes in the code architecture and APIs. Please do not hesitate in contacting us via farseer-nmr@googlegroups.com.
 
 # Index
 
