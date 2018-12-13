@@ -1,96 +1,83 @@
-_Farseer-NMR runs on [Unix based systems](https://en.wikipedia.org/wiki/Unix). Attempting to run the current version under Windows machines will fail. Farseer-NMR has been built in its entirety using [Python](https://www.python.org/) libraries and we try to keep it up-to-date with the Python community. We expect to expand Farseer-NMR to other platforms soon, stay tuned :-)_
-
-1. [Downloading and Updating](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-and-updating)
-    1. [Cloning](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#cloning-the-running-build-from-the-github-repository-preferred-practice)
-    1. [Manual Download](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-the-running-build-manually)
-    1. [Download Release](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download-the-stable-version)
-1. [Installation](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#installation)
-    1. [Anaconda Environment](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#creating-a-dedicated-anaconda-environment)
-    1. [Miniconda](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#setting-up-a-miniconda-for-farseer-nmr)
-    1. [For advanced users](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#installation-for-advanced-users)
-1. [Running](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-farseer-nmr)
-    1. [without the GUI](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-without-the-gui)
-
-
-# Download and Updating
-
-There are two types of versions of Farseer-NMR that you can use: 1) the current build, that has the latest bug corrections and improvements and 2) the regular release, that is published periodically after a given amount of changes are produced. Both types are production ready and all Farseer-NMR versions are tagged with a version number from which the user can refer to.
-
-## Cloning the running build from the GitHub repository (preferred practice)
-
-The easiest way to access the latest version of Farseer-NMR (current running build) is to directly clone it from the GitHub repository, that is, copying the Farseer-NMR project repository to a folder in your computer.
-
-1. [Install Git in your computer](https://gist.github.com/derhuerst/1b15ff4652a867391f03) (if not yet).
-1. Clone the repository.
-    1. In your `Terminal` window, navigate to a folder of your choice and execute the command bellow to copy the current version of Farseer-NMR to your computer:
-        1. `git clone https://github.com/Farseer-NMR/FarSeer-NMR`
-1. Install the required Python libraries according to the tutorial bellow.
-1. To keep Farseer-NMR updated to the latest version simply navigate to the Farseer-NMR folder and execute `git pull`, this will download the latest version.
-
-## Download the running build manually
-
-1. Download and extract the compressed file of the latest daily build [here](https://github.com/Farseer-NMR/FarSeer-NMR.git).
-1. Unpack the file in a folder of you convenience.
-1. Install the required Python libraries according to the tutorial bellow.
-1. To keep Farseer-NMR updated simply download the compressed file again and *replace* the old folders in the Farseer-NMR main folder in your computer. Do not delete the additional folders and files that are created during the Python library installation.
-
-## Download a release
-
-Regular releases are published everytime after a certain amount of corrections or improvements are performed; normally, each release denotes a milestone achievement.
-
-1. Download and extract the compressed file of the latest published release [here](https://github.com/Farseer-NMR/FarSeer-NMR/releases).
-1. Unpack the file in a folder of you convenience.
-1. Install the required Python libraries according to the tutorial bellow.
-1. To keep Farseer-NMR updated simply download the compressed file again and *replace* the old folders in the Farseer-NMR main folder in your computer. Do not delete the additional folders and files that are created during the Python library installation.
-
-# Installation
-
-The installation of Farseer-NMR is simply a step to configure the required Python packages, environment and path and is, therefore, independent of the Download and Updating steps. We provide ready-to-run scripts that perform this tasks automatically.
-
-**To install Farseer-NMR firstly:**
-
-1. Follow the Download instructions.
-1. In your Terminal emulator, navigate to the Farseer-NMR folder.
-1. We provide different installation scripts and instructions, simply, execute the one that is more appropriate to you and your system.
-
-
-### Creating a dedicated Anaconda environment
-
-If you use [Anaconda](https://www.anaconda.com/download/) as your Python distribution you can easily install a dedicated [Anaconda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html) for Farseer-NMR - this is the easiest way to configure the required Python libraries. Using environments ensures the integrity of the software and its dependencies.
-
-1. Give execution permissions to Linux_install_env.sh
 ```
-chmod u+x Linux_install_env.sh
-```
-2. Run Linux_install_env.sh. This will create an Anaconda environment with all the required libraries to run Farseer-NMR inside the `envs` directory of your Anaconda installation.
-```
-./Linux_install_env.sh
+Updated: December 2018
+Farseer-NMR version: +1.3.0
 ```
 
-### Setting up a Miniconda for Farseer-NMR
+# Index
 
-If you do not use Anaconda as your Python package manager or you do not want to alter it anyhow, then you can download and install a dedicated Miniconda distribution inside the Farseer-NMR main folder. This setup demands extra disk space (approximately 3GBs) but ensures that you can run Farseer-NMR independently from your Python installation setup. Do this with the following steps:
+1. [Support](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#support)
+1. [Download](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download)
+1. [Install](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#install)
+1. [Update](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#update)
+1. [Troubleshooting](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#troubleshooting)
+1. [Running Farseer-NMR](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#running-farseer-nmr)
 
-1. Give execution permissions to Linux_install_Miniconda.sh
+# Support
+
+Farseer-NMR is fully supported for GNU/Linux 32 and 64-bits and MacOS 64-bits with high resolution screens, and partially for Windows 64-bits.
+
+_Note for Windows users:_ after installation you may wish to read [here](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#running-on-windows) to understand how to run Farseer-NMR on Windows. It's very easy but non-obvious.
+
+Farseer-NMR has been built in its entirety using [Python](https://www.python.org/) libraries and we try to keep it up-to-date with the Python community. For additional support please contact us at farseer-nmr@googlegroups.com.
+
+# Download
+
+- **Download the latest version of Farseer-NMR [here](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)**.
+- View the GitHub repository [here](https://github.com/Farseer-NMR/FarSeer-NMR) - __for developers__.
+- If you specifically required an older version, please go through the **release** page [here](https://github.com/Farseer-NMR/FarSeer-NMR/releases) - older version may not necessarily follow this installation tutorial.
+
+# Install
+
+The installer of Farseer-NMR is compatible with Python 2.7 and 3.x series - it is expected to work in any system with one of these Python versions installed. *Avoid using space named paths:* use `my_folder` instead of `my folder`, this can hinders Farseer-NMR installation.
+
+Simply run the command bellow and follow the given instructions:
+
 ```
-chmod u+rwx Linux_install_Miniconda.sh
+python setup.py
+``` 
+
+There are two installation routines: _automatic_ and _manual_.  
+- The **automatic** (recommended) option will install a Miniconda distribution in the Farseer-NMR folder with all the required Python libraries, this Miniconda installation will not conflict with your system's Python installation. Also, the executable files will be configured accordingly.
+- The **manual** installation will create a TEMPLATE of the executable files. You should manually configure all the required Python libraries for Farseer-NMR as well as the compatibility between the executable files and those Python libraries. You can use the `farseernmr.yml` file inside the `install` folder to guide you in the required Python dependencies.
+
+The installation option will create an `install.log` file. If you have doubts to not hesitate in contacting us to farseer-nmr@googlegroups.com and provide the `install.log` file.
+
+# Update
+
+If the installation process completes successfully, a `farseer_update` file will be created inside the `bin` folder. Simply run this executable file to update Farseer-NMR to the latest version.
+
+If the updater fails please mail us (farseer-nmr@googlegroups.com) with the `update.log` file. At any time you can remove the Farseer-NMR folder and reinstall Farseer-NMR again following the [Download](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#download) and [Installation](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update#instal) sections.
+
+# Troubleshooting
+
+## GUI displaying badly
+
+The current GUI was optimized to high resolution screens. It will fail to display properly on low resolution screens.
+
+Some MacOSX users have experienced bad GUI display on small sized yet high resolution retina screens.
+
+We are very thankful for your patient and we are working hard to solve this GUI issue as soon as possible.
+
+## PyQt GUI not launching
+
+Some Linux users have experienced the following error:
+
 ```
-2. Run Linux_install_Miniconda.sh. This will install a Miniconda distribution with all libraries required to run Farseer-NMR.
-```
-./Linux_install_Miniconda.sh
+This application failed to start because it could not find or load the Qt platform plugin "xcb"
+in "".
+
+Available platform plugins are: minimal, offscreen, xcb.
+
+Reinstalling the application may fix this problem.
 ```
 
-### Installation for advanced users
-
-If you are an advanced user proficient in manually managing your own installed Python libraries, you can get a list of the libraries required to run Farseer-NMR in the `spec-files` inside the [Documentation folder](https://github.com/Farseer-NMR/FarSeer-NMR/tree/master/Documentation). Afterwards, to create the Farseer-NMR execution files simply run:
+**Solution:** add the following to the beginning of your `.bashrc` file or terminal env: 
 
 ```
-./Linux_install_manual.sh
+"LD_LIBRARY_PATH=/usr/lib"
 ```
 
-You may wish to manually edit the execution scripts afterwards according to your system preferences.
-
-## Running Farseer-NMR
+# Running Farseer-NMR
 
 Now that you have installed Farseer-NMR, checkout [here](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#running-farseer-nmr) how to run it `;-)`.
 

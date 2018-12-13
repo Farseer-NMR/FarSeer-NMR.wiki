@@ -1,3 +1,8 @@
+```
+Updated: December 2018
+Farseer-NMR version: +1.3.0
+```
+
 # Introduction
 
 Before or during the calculation run, Farseer-NMR tries to identify possible mistakes introduced by the user that could give rise to wrong analysis results or program crashes. *Mistakes* can be of several nature, for example, wrong input data format or wrong feature selection. 

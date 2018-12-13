@@ -25,6 +25,6 @@ Teixeira, J.M.C., Skinner, S.P., Arbesú, M., Breeze, A.L., Pons, M. **J Biomol 
 The Farseer-NMR Project wans to acknowledge to following people for their contributions to the project:
 
 - Susana Barrera-Vilarmau ([ORCID 0000-0003-4868-6593](https://orcid.org/0000-0003-4868-6593)): beta-tester, data provider, plot suggestions
-- Jamie Ferrar [Artistic Systems](https://twitter.com/artisticsystems): for providing the UI branding
-- João P.G.L.M. Rodrigues ([ORCID 0000-0001-9796-3193](https://orcid.org/0000-0001-9796-3193)): for all the years of coding discussions and mentorship, and in particular for the help in setting the Farseer-NMR organization profile on GitHub.
+- Jamie Ferrar, [Artistic Systems](https://twitter.com/artisticsystems): for providing the UI branding
+- [João P.G.L.M. Rodrigues](https://github.com/JoaoRodrigues): for all the years of coding discussions and mentorship, and in particular for the help in setting the Farseer-NMR organization profile on GitHub.
 - Héctor Fuentes: intensive beta-tester, specially for the Windows version.
