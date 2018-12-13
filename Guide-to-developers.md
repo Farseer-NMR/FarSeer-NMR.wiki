@@ -38,7 +38,7 @@ Farseer-NMR opts for long-term stability, yet it is completely open for new meth
 
 # Farseer-NMR Code Style
 
-The Farseer-NMR Code Style follows [PEP8](https://www.python.org/dev/peps/pep-0008/) rules yet allowing some necessary expecptions. The following [flake8](http://flake8.pycqa.org/en/latest/) options enforce Farseer-NMR coding style: `flake8 --hang-closing --ignore=W293,W503,E402` (pease follow these rules when submitting Pull Requests)
+The Farseer-NMR Code Style follows [PEP8](https://www.python.org/dev/peps/pep-0008/) rules yet allowing some necessary exceptions. The following [flake8](http://flake8.pycqa.org/en/latest/) options enforce Farseer-NMR coding style: `flake8 --hang-closing --ignore=W293,W503,E402` (pease follow these rules when submitting Pull Requests)
 
 ```
 # W293 blank line contains whitespaces
