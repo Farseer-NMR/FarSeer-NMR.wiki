@@ -28,3 +28,4 @@ The Farseer-NMR Project wans to acknowledge to following people for their contri
 - Jamie Ferrar, [Artistic Systems](https://twitter.com/artisticsystems): for providing the UI branding
 - [João P.G.L.M. Rodrigues](https://github.com/JoaoRodrigues): for all the years of coding discussions and mentorship, and in particular for the help in setting the Farseer-NMR organization profile on GitHub.
 - Héctor Fuentes: intensive beta-tester, specially for the Windows version.
+-  To all the users and participants of the Farseer-NMR workshops, thanks for your feedback, opinions and interest. Your contribution is definitively making Farseer-NMR growing bigger and robust! 
