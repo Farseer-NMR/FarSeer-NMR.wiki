@@ -5,6 +5,7 @@ Updated: December 2018
 ### Farseer NMR Helpful links
 Here you will find a quick list of helpful links.
 
+* [Blog and Announcements][9]
 * [Download, Install and Update][1]
 * [Documentation][2]
 * [Warnings, Errors and Troubleshooting (WET) lits][3]
@@ -22,3 +23,4 @@ Here you will find a quick list of helpful links.
 [6]:https://groups.google.com/forum/#!forum/farseer-nmr
 [7]:https://www.researchgate.net/project/Farseer-NMR-automatic-treatment-and-plotting-of-large-scale-NMR-titration-data
 [8]:https://twitter.com/farseer_nmr
+[9]:https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog
