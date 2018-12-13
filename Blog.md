@@ -12,7 +12,9 @@ The major upgrade in this version is the introduction of a **multiplatform** and
 python install_farseernmr.py
 ```
 
-the installer is UNIX (GNU/Linux and MAC) and Windows compatible and runs on both Python 2.7 and 3.x series.
+the installer is UNIX (GNU/Linux and MAC) and Windows compatible and runs on both Python 2.7 and 3.x series. 
+
+The creation of this installer was driven by all the feedback obtained during the workshops performed along this first year of 2018. Thank you all for your help and guidance!
 
 [Download here the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
 
