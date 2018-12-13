@@ -24,7 +24,7 @@ Many of our workflow lines comply with such strategy, but not all of them do it 
 
 ## Keep updated to the latest
 
-Be not afraid to update your code to the latest versions within the Python community. But keep an eye not to break backwards compatibility.
+Be not afraid to update your code to the latest versions within the Python community. But keep an eye not to break backwards compatibility. If necessary you can propose an update to the `farseernmr.yml` Conda ENV.
 
 ## Choose carefully
 
