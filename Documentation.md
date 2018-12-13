@@ -38,14 +38,16 @@ You can run a Farseer-NMR calculation without using the GUI providing a previous
 1. Setup your configuration file manually.
     1. copy the `default_config.json` file from the `core` folder to the folder where you wish to perform your calculation.
     1. edit the file with your favourite text editor, the file contains several dictionaries with all the options possible to set up. Find a full description of the `default_config.json` file [here](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-configuration-file) and alter it accordingly to your needs.
+    1. or simply use a config file previously configured from the GUI.
 1. Setup the `spectra` folder according to [these instructions](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#the-spectra-folder).
+    1. you can also used a `spectra` folder previously generated from a GUI run.
 1. Execute Farseer-NMR with the following command;
  
 ```
 ./farseer_cmd <CONFIG.JSON> [PATH_TO_SPECTRA_FOLDER]
 ```
 
-where, `<CONFIG.JSON>` is the path to your configuration file and `[PATH_TO_SPECTRA_FOLDER]` is an optional parameter to identify the path to the `spectra` folder. If not provided, Farseer-NMR will look for `spectra_path` parameter in the configuration file, if not present will take the current folder.
+where, `<CONFIG.JSON>` is the path to your configuration file and `[PATH_TO_SPECTRA_FOLDER]` is an optional parameter to identify the path to the folder where the `spectra` folder residues. If not provided, Farseer-NMR will look for `spectra_path` parameter in the configuration file, if not present will take the current folder.
 
 ## Running on Windows
 
@@ -53,9 +55,7 @@ The Farseer-NMR installation and execution was tested on a Windows 10 Pro machin
 
 You are on Windows, so try _double-click_ on the `farseer_gui.py` file `;-)`. In the current version (+1.3.0) the output generated during the calculation won't be shown on a pop-up window, it is registered in the `farseernmr.log` file. If you wish to see on-the-fly the calculations output you should run Farseer-NMR command line.  
 
-_If double-click does not work, try running via command line._  
-
-To run Farseer-NMR command line, open the `TERMINAL` and navigate to `bin` inside the Farseer-NMR folder. Simply execute one of the executable scripts by calling its name WITHOUT any mention to the Python interpreter, for example:
+_If double-click does not work, try launching the GUI via command line._  For that, open the `TERMINAL` and navigate to `bin` folder inside the Farseer-NMR installation folder. Simply execute one of the executable scripts by calling its name WITHOUT any mention to the Python interpreter, for example:
 
 YES:
 ```
@@ -70,14 +70,18 @@ python farseer_gui.py
 If this fails, try explicitly using your Python Farseer-NMR ENV executable. For example (_from inside the `bin` folder_):  
 
 ```
-C:\Users\<user_name>\FarSeer-NMR\miniconda\envs\farseernmr\python.exe farseer_gui
+C:\Users\<user_name>\<FarSeer-NMR>\miniconda\envs\farseernmr\python.exe farseer_gui
 ```
 
-Replace the above `python.exe` ENV path for the one referent to your installation, you can find the that path in the `install_reg.py` file under the variable name `python_exec`:
+Replace the above `python.exe` ENV path for the one referent to your installation, you can find the that path in the `install_reg.py` file (created during the installation) under the variable name `python_exec`, for example:
 
 ```
 python_exec = 'C:\Users\<user_name>\FarSeer-NMR\miniconda\envs\farseernmr\python.exe'
 ```
+
+### Running command-line on Windows
+
+To run Farseer-NMR command-line, that is, without using the GUI follow the [same instructions as for UNIX](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#running-command-line) systems but considering the execution requirements described for lauching the GUI on Windows.
 
 # The Configuration File
 
