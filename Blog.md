@@ -2,15 +2,15 @@
 
 ## Patch v1.3.1 released
 
-A user as addressed us with a bug in the _Extended Bar_ plots templates where the `xticks` and `xticks_labels` were not displaying properly for large proteins.
+A user has addressed us with a bug in the _Extended Bar_ plots templates where the `xticks` and `xticks_labels` were not displaying properly for large proteins.
 
 The current patch corrects that behaviour.
 
-Now, for _Extended bar_ plots, both horizontal and vertical, `xticks` are set to a maximum to avoid tick crowing and label overlap, ticks are then displayed evenly spaced. Therefore, for datasets where a `FASTA` file was used to identify `unassigned` residues, tick separation will have a direct relation with the protein length, while if no `FASTA` is used, tick separation will relate to the number of residues in the reference peaklist.
+Now, for both horizontal and vertical _Extended bar_ plots, `xticks` are set to a maximum to avoid tick crowing and label overlap, ticks are then displayed evenly spaced. Therefore, for datasets where a `FASTA` file was used to identify `unassigned` residues, tick separation will have a direct relation with the protein length, while if no `FASTA` is used, tick separation will relate to the number of residues in the reference peaklist.
 
-For _Compacted bar_ plots, ticks are displayed for residues multiples of 10, if no `FASTA` is used, xticks won't be evenly spaced. If the number of `xticks` is higher than 10, multiples of 100 are used.
+For _Compacted bar_ plots, ticks are displayed for residues multiples of 10, regardless of how many bars separate the ticks. That is, if no `FASTA` is used, xticks won't be evenly spaced, while if a `FASTA` file is used, `xticks` will nicely display evenly. If the number of `xticks` is higher than 10, multiples of 100 are used, _or 1000, and so forth..._
 
-This is an open question for users: How would you like to see ticks represented in those cases where very large proteins are analysed? What would be the best to fit your work? Send us your answer to farseer-nmr@googlegroups.com.
+This is an open question for users: How would you like to see ticks represented for very large proteins? Which way fits your work best? Send us your answer to farseer-nmr@googlegroups.com.
 
 [Download here the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
 
