@@ -24,7 +24,7 @@ Farseer-NMR has been built in its entirety using [Python](https://www.python.org
 
 - **Download the latest version of Farseer-NMR [here](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)**.
 - View the GitHub repository [here](https://github.com/Farseer-NMR/FarSeer-NMR) - __for developers__.
-- If you specifically required an older version, please go through the **release** page [here](https://github.com/Farseer-NMR/FarSeer-NMR/releases) - older version may not necessarily follow this installation tutorial.
+- If you specifically require an older version, please go through the **release** page [here](https://github.com/Farseer-NMR/FarSeer-NMR/releases) - older versions may not necessarily follow this installation tutorial.
 
 # Install
 
@@ -33,12 +33,12 @@ The installer of Farseer-NMR is compatible with Python 2.7 and 3.x series - it i
 Simply run the command bellow and follow the given instructions:
 
 ```
-python setup.py
+python install_farseernmr.py
 ``` 
 
 There are two installation routines: _automatic_ and _manual_.  
-- The **automatic** (recommended) option will install a Miniconda distribution in the Farseer-NMR folder with all the required Python libraries, this Miniconda installation will not conflict with your system's Python installation. Also, the executable files will be configured accordingly.
-- The **manual** installation will create a TEMPLATE of the executable files. You should manually configure all the required Python libraries for Farseer-NMR as well as the compatibility between the executable files and those Python libraries. You can use the `farseernmr.yml` file inside the `install` folder to guide you in the required Python dependencies.
+- The **automatic** (recommended) option will install a [Miniconda](https://conda.io/miniconda.html) distribution in the Farseer-NMR folder with all the required Python libraries, this Miniconda installation will not conflict with your system's Python installation. Also, the executable files will be configured accordingly.
+- The **manual** installation will create TEMPLATE executable files. You should manually configure all the required Python libraries for Farseer-NMR as well as the compatibility between the executable files and those Python libraries, for example via _shebangs_. You can use the `farseernmr.yml` file inside the `install` folder to guide you in the required Python dependencies.
 
 The installation option will create an `install.log` file. If you have doubts to not hesitate in contacting us to farseer-nmr@googlegroups.com and provide the `install.log` file.
 
