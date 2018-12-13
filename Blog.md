@@ -4,7 +4,7 @@
 
 Dear All,
 
-We are happy to announce that we version 1.3.0 was released!
+We are happy to announce the release of **version 1.3.0**!
 
 The major upgrade in this version is the introduction of a **multiplatform** and **straightforward** installer. To install Farseer-NMR simply run:
 
@@ -12,18 +12,15 @@ The major upgrade in this version is the introduction of a **multiplatform** and
 python install_farseernmr.py
 ```
 
-the installer is Windows and UNIX (GNU/Linux and MAC) compatible and runs on Python 2.7 and 3.x series.
+the installer is UNIX (GNU/Linux and MAC) and Windows compatible and runs on both Python 2.7 and 3.x series.
 
-[Download the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
+[Download here the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
 
-In this way, Farseer-NMR can now execute also on Windows machines! It was tested for Windows 10 and it might have some sporadic bugs though - _let's call it a beta version_. Hopefully, you will give a try and help us out spotting those bugs `;-)`.
+Yes, Farseer-NMR can now execute also on Windows machines! It was tested on Windows 10 Pro (thank you Héctor Fuentes); it might have some sporadic bugs here and there though - _let's call it a beta version for now_ - but, hopefully, you will give it a try and help us out spotting those bugs `;-)` as our support for Windows machines is still reduced. For GNU/Linux and MAC we give full support!
 
-This new version provides algo an *updater*; now, you can keep Farseer-NMR up to the latest version in one go and independently of any GitHub installation on your computer.
+This new version provides also an *updater*; now, you can keep Farseer-NMR up to the latest version in one go and independently of any GitHub installation on your compute: simply run: the `farseer_updater` exec file that is created after the installation.
 
-In our [Wiki page](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update) you will find detailed information on how to download, install, run and update Farseer-NMR!
+In our [Wiki page](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Download,-Install-and-Update) you will find detailed information on how to download, install, run and update Farseer-NMR! If you are using Farseer-NMR in a Windows machine we advise you to read the [how to for Windows](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Documentation#running-on-windows), though it is **very easy**, the execution command is not obvious!
 
 _Cheers_
 _The Farseer-NMR Project_
--- 
-João M.C. Teixeira, PhD
-bit.ly/joaomcteixeira
