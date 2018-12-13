@@ -34,7 +34,7 @@ Farseer-NMR opts for long-term stability, yet it is completely open for new meth
 - use `numpy` instead of `pandas` whenever possible, _even if that requires more lines of code_
 - use `matplotlib` instead of other plotting libraries _unless you are seeking for an exclusive feature_
 
-**IMPORTANT:** we are not judging the quality of any library at all. All Python libraries are *spectacular* `:-)` we simply prime long-term stability.
+**IMPORTANT:** we are not judging the quality of any library at all. All Python libraries are *spectacular* `:-)` and highly important to the community, we simply prime long-term stability.
 
 # Farseer-NMR Code Style
 
