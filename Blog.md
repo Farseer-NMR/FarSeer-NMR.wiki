@@ -13,6 +13,8 @@ The installation libraries incorpored in version [1.3.0](https://github.com/Fars
 
 For those users that had installed version 1.3.0, it is now necessary to reinstall from scratch version 1.3.2 because the 1.3.0 updater is not compatible with the new version. We apologize for the inconvinience.
 
+[Download here the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
+
 Read more on the new installation routines on the release note of version [1.3.0](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released).
 
 ## Patch v1.3.1 released
