@@ -11,7 +11,7 @@
 
 The installation libraries incorpored in version [1.3.0](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released) are now officially part of the [Tree-of-Life project](https://github.com/joaomcteixeira/Tree-of-Life), the Farseer-NMR project has been upgraded accordingly.
 
-For those users that had installed version 1.3.0, it is now necessary to reinstall from scratch version 1.3.2 because the 1.3.0 updater is not compatible with the new version. We apologize for the inconvinience.
+For those users that had installed version 1.3.0, it is now necessary to reinstall from scratch version 1.3.2 because the 1.3.0 updater is not compatible with the new version. We apologize for the inconvenience.
 
 [Download here the latest version of Farseer-NMR.](https://github.com/Farseer-NMR/FarSeer-NMR/archive/master.zip)
 
