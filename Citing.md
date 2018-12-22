@@ -29,5 +29,5 @@ The Farseer-NMR Project wans to acknowledge to following people for their contri
 - [João P.G.L.M. Rodrigues](https://github.com/JoaoRodrigues): for all the years of coding discussions and mentorship, and in particular for the help in setting the Farseer-NMR organization profile on GitHub.
 - Héctor Fuentes: intensive beta-tester, specially for the Windows version.
 - To all the users and participants of the Farseer-NMR workshops, thanks for your feedback, opinions, testing, interest and patient. Your contribution is definitively making Farseer-NMR growing bigger and robust! Special thanks to:
-    - [Miceal Silva (Nova University of Lisbon)](https://www.researchgate.net/profile/Micael_Silva)
+    - [Micael Silva (Nova University of Lisbon)](https://www.researchgate.net/profile/Micael_Silva)
     - [Wouter Elings (Leiden University)](https://www.universiteitleiden.nl/en/staffmembers/wouter-elings#tab-1)
