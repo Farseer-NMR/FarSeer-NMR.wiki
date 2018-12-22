@@ -1,5 +1,20 @@
 # Blog and Annoucements
 
+## Index
+
+- [Latest Post](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
+- [Patch v1.3.2](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
+- [Patch v1.3.1 released](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v131-released)
+- [v1.3.0 released!](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released)
+
+## Patch v1.3.2
+
+The installation libraries incorpored in version [1.3.0](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released) are now officially part of the [Tree-of-Life project](https://github.com/joaomcteixeira/Tree-of-Life), the Farseer-NMR project has been upgraded accordingly.
+
+For those users that had installed version 1.3.0, it is now necessary to reinstall from scratch version 1.3.2 because the 1.3.0 updater is not compatible with the new version. We apologize for the inconvinience.
+
+Read more on the new installation routines on the release note of version [1.3.0](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released).
+
 ## Patch v1.3.1 released
 
 A user has addressed us with a bug in the _Extended Bar_ plots templates where the `xticks` and `xticks_labels` were not displaying properly for large proteins.
