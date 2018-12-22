@@ -15,7 +15,7 @@
 
 # Documentation PDF
 
-We are currently migrating our [documentation PDF](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Full_Documentation.pdf) to this online wiki page. Find in this page the most updated information and in the PDF file all the information that has not yet been covered here.
+We are currently migrating our [documentation PDF](https://github.com/Farseer-NMR/FarSeer-NMR/blob/master/Documentation/Farseer-NMR_Documentation.pdf) to this online wiki page. Find in this page the most updated information and in the PDF file all the information that has not yet been covered here.
 
 # Running Farseer-NMR
 
