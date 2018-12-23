@@ -3,9 +3,31 @@
 ## Index
 
 - [Latest Post](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
+- [Thank you for this first year](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#thank-you-for-this-first-year)
 - [Patch v1.3.2](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
 - [Patch v1.3.1 released](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v131-released)
 - [v1.3.0 released!](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#v130-released)
+
+## Thank you for this first year
+
+Dear colleagues,
+
+Approximately one year ago we were submitting the first version of our original article to the Journal of Biomolecular NMR; later, [on 11 May 2018 Farseer-NMR saw (officially) the light of day for the first time](https://link.springer.com/article/10.1007/s10858-018-0182-5).
+
+Since that moment, The Farseer-NMR publication has amassed more than 1.1k downloads! This is an amazing achievement for our project, which fills me with joy and gratitude.
+
+During this year, [5 workshops were held Europe wide](https://www.researchgate.net/project/Farseer-NMR-automatic-treatment-analysis-and-plotting-of-large-multi-variable-NMR-data), always featuring large audiences being the one in the Nova University of Lisbon the largest!
+
+The interaction with all the users during workshops is having an incredible POSITIVE impact on the development of the project. Many features have been suggested, bugs identified and even issues that were not thought in the beginning are now already solved (the new installation routine is the most important example of this so far).
+
+I wish to personally and deeply THANK all of you for your interest, dedication, testing and, above all, patience ;-) The Farseer-NMR project is evolving and changing fast and I know that may cause you some troubles sometimes (reinstallations :-P) but, I am positive you understand this situation and you will stay with us in this quest of improving Farseer-NMR ;-)
+
+I wish very nice vacations to ALL of you, whether they are Christmas and new year's eve or the celebration of your choice :-)
+
+Hope to see you for the next year of developments,
+Stay tuned,
+
+[João M.C. Teixeira](https://github.com/joaomcteixeira)
 
 ## Patch v1.3.2
 
