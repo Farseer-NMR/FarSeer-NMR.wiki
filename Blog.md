@@ -2,7 +2,7 @@
 
 ## Index
 
-- [Latest Post](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
+- [Latest Post](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#thank-you-for-this-first-year)
 - [Thank you for this first year](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#thank-you-for-this-first-year)
 - [Patch v1.3.2](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v132)
 - [Patch v1.3.1 released](https://github.com/Farseer-NMR/FarSeer-NMR/wiki/Blog#patch-v131-released)
